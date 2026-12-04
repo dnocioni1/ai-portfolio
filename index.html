@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Darío Nocioni — AI Applied Portfolio</title>
-<meta name="description" content="Darío Nocioni — Digital executive applying AI to build products, automate operations, and execute strategy. 15+ years in LATAM. CEIBS Global EMBA 2024.">
-<meta property="og:title" content="Darío Nocioni — AI Applied Portfolio">
-<meta property="og:description" content="25+ real projects. 5 live products. E-commerce, automation, AI agents, and digital strategy across LATAM.">
+<title>Darío Nocioni — Consultor en Estrategia y Operaciones · IA aplicada</title>
+<meta name="description" content="Darío Nocioni — Consultor en Estrategia y Operaciones con IA aplicada. 15+ años liderando negocios digitales en Latinoamérica. Casos en hospitalidad, legaltech, retail y consumo.">
+<meta property="og:title" content="Darío Nocioni — Consultor en Estrategia y Operaciones · IA aplicada">
+<meta property="og:description" content="Estrategia, rediseño de procesos e IA aplicada, del diagnóstico a la implementación. Casos reales con datos reales.">
 <meta property="og:url" content="https://ai-portfolio-dnocioni1.vercel.app">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -49,18 +50,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:58px;display:flex;ali
 .nav-cta:hover{opacity:.85}
 
 /* HERO */
-.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4rem;padding:7rem 4rem 4rem;max-width:1200px;margin:0 auto}
-.hero-left{}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4rem;padding:7rem 4rem 4rem;max-width:1200px;margin:0 auto}
 .hero-eyebrow{font-family:var(--mono);font-size:.72rem;color:var(--amber);letter-spacing:.12em;text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
 .hero-eyebrow::before{content:'';width:20px;height:1px;background:var(--amber)}
-.hero h1{font-family:var(--display);font-size:clamp(2.2rem,4vw,3.4rem);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin-bottom:1.5rem}
+.hero h1{font-family:var(--display);font-size:clamp(2.2rem,4vw,3.4rem);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin-bottom:1.5rem}
 .hero h1 em{font-style:normal;color:var(--amber)}
-.hero-sub{font-size:1rem;color:var(--slate);line-height:1.75;max-width:480px;margin-bottom:2rem}
+.hero-sub{font-size:1rem;color:var(--slate);line-height:1.75;max-width:520px;margin-bottom:2rem}
 .hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
 .btn-primary{background:var(--amber);color:#000;font-weight:700;font-size:.88rem;padding:.75rem 1.5rem;border-radius:8px;text-decoration:none;transition:opacity .2s}
 .btn-primary:hover{opacity:.85}
 .btn-secondary{border:1px solid var(--border);color:var(--slate);font-size:.88rem;padding:.75rem 1.5rem;border-radius:8px;text-decoration:none;transition:border-color .2s,color .2s}
 .btn-secondary:hover{border-color:var(--amber);color:var(--amber)}
+.hero-areas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem}
+.hero-area{font-family:var(--mono);font-size:.68rem;color:var(--slate);border:1px solid var(--border);border-radius:20px;padding:.3rem .8rem;letter-spacing:.03em}
 
 /* HERO RIGHT */
 .hero-right{display:flex;flex-direction:column;align-items:center;gap:2rem}
@@ -74,83 +76,101 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:58px;display:flex;ali
 .hero-stat-num{font-family:var(--display);font-size:1.8rem;font-weight:800;color:var(--amber);line-height:1}
 .hero-stat-label{font-size:.72rem;color:var(--slate);margin-top:.3rem}
 
-/* TERMINAL */
-.terminal{background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:1.25rem 1.5rem;font-family:var(--mono);font-size:.78rem;margin-top:1.5rem;width:100%}
-.terminal-bar{display:flex;gap:5px;margin-bottom:.75rem}
-.td{width:9px;height:9px;border-radius:50%}
-.td-r{background:#FF5F57}.td-y{background:#FEBC2E}.td-g{background:#28C840}
-.terminal-line{color:rgba(255,255,255,.8)}
-.t-prompt{color:var(--green)}
-.t-cmd{color:#60A5FA}
-.cursor{display:inline-block;width:7px;height:13px;background:var(--amber);vertical-align:middle;margin-left:2px;animation:blink 1.1s step-end infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-
 /* SECTION BASE */
 .section{padding:5rem 2rem}
 .section-inner{max-width:1100px;margin:0 auto}
 .section-header{margin-bottom:3rem}
 .eyebrow{font-family:var(--mono);font-size:.7rem;color:var(--amber);letter-spacing:.14em;text-transform:uppercase;margin-bottom:.6rem}
 .section-title{font-family:var(--display);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.15}
-.section-sub{color:var(--slate);font-size:.95rem;margin-top:.6rem;max-width:560px;line-height:1.7}
+.section-sub{color:var(--slate);font-size:.95rem;margin-top:.6rem;max-width:600px;line-height:1.7}
 
-/* FILTER TABS */
-.filter-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2.5rem}
-.filter-tab{font-family:var(--mono);font-size:.72rem;font-weight:500;padding:.45rem 1rem;border-radius:20px;border:1px solid var(--border);color:var(--slate);background:transparent;cursor:pointer;transition:all .2s;letter-spacing:.04em}
-.filter-tab:hover{border-color:var(--amber-border);color:var(--amber)}
-.filter-tab.active{background:var(--amber);border-color:var(--amber);color:#000;font-weight:700}
-
-/* PROJECT CARDS GRID */
-.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.25rem}
-.project-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;transition:transform .2s,border-color .2s,box-shadow .2s;display:flex;flex-direction:column;gap:1rem}
-.project-card:hover{transform:translateY(-3px);border-color:var(--amber-border);box-shadow:0 8px 32px rgba(245,158,11,.08)}
-.project-card.hidden{display:none}
-.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
-.card-icon{font-size:1.4rem;flex-shrink:0}
-.card-badges{display:flex;flex-direction:column;align-items:flex-end;gap:.4rem}
+/* CASE CARDS */
+.cases-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.case-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;display:flex;flex-direction:column;gap:1rem;transition:transform .2s,border-color .2s,box-shadow .2s}
+.case-card:hover{transform:translateY(-3px);border-color:var(--amber-border);box-shadow:0 8px 32px rgba(245,158,11,.08)}
+.case-card.featured{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;align-items:start}
+.case-head{display:flex;flex-direction:column;gap:.75rem}
+.case-meta{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.case-sector{font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.1em;text-transform:uppercase}
+.case-title{font-family:var(--display);font-size:1.15rem;font-weight:700;line-height:1.3}
+.case-card.featured .case-title{font-size:1.45rem}
+.case-blocks{display:flex;flex-direction:column;gap:.9rem}
+.case-block-label{font-family:var(--mono);font-size:.64rem;color:var(--slate-dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.2rem}
+.case-block-text{font-size:.86rem;color:var(--slate);line-height:1.65}
+.case-result{background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:8px;padding:.7rem 1rem;font-size:.84rem;color:var(--white);line-height:1.55}
+.case-result strong{color:var(--amber)}
 .badge{font-family:var(--mono);font-size:.62rem;font-weight:600;padding:.22rem .6rem;border-radius:20px;letter-spacing:.04em;white-space:nowrap}
 .badge-prod{background:var(--green-dim);color:#34D399;border:1px solid rgba(16,185,129,.2)}
 .badge-practice{background:var(--blue-dim);color:#60A5FA;border:1px solid rgba(59,130,246,.2)}
 .badge-explore{background:var(--purple-dim);color:#A78BFA;border:1px solid rgba(139,92,246,.2)}
-.badge-cat{background:rgba(255,255,255,.05);color:var(--slate);border:1px solid var(--border)}
-.card-title{font-family:var(--display);font-size:1rem;font-weight:700;color:var(--white);line-height:1.3}
-.card-desc{font-size:.83rem;color:var(--slate);line-height:1.65}
-.card-points{display:flex;flex-direction:column;gap:.35rem;margin-top:.25rem}
-.card-point{display:flex;gap:.6rem;font-size:.8rem;color:var(--slate);line-height:1.45}
-.card-point::before{content:'→';color:var(--amber);opacity:.6;flex-shrink:0;margin-top:.02rem}
+.badge-live{background:var(--amber-dim);color:var(--amber);border:1px solid var(--amber-border)}
 .card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.75rem;border-top:1px solid var(--border)}
 .tag{font-family:var(--mono);font-size:.62rem;color:var(--slate-dim);background:rgba(255,255,255,.03);border:1px solid var(--border);padding:.18rem .5rem;border-radius:4px}
-.card-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;color:var(--amber);text-decoration:none;margin-top:.5rem;transition:opacity .2s}
+.card-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;color:var(--amber);text-decoration:none;transition:opacity .2s}
 .card-link:hover{opacity:.75}
 .card-link::after{content:'↗';font-size:.7rem}
 
-/* SKILLS GRID */
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
-.skill-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;transition:border-color .2s}
-.skill-card:hover{border-color:var(--amber-border)}
-.skill-name{font-family:var(--display);font-weight:700;font-size:.95rem;margin-bottom:.5rem}
-.skill-desc{font-size:.82rem;color:var(--slate);line-height:1.6}
-.skill-meter{display:flex;gap:4px;margin-top:1rem}
-.skill-dot{width:8px;height:8px;border-radius:50%;background:var(--border)}
-.skill-dot.on{background:var(--amber)}
-.skill-lv{font-family:var(--mono);font-size:.65rem;color:var(--slate-dim);margin-left:.5rem;align-self:center}
+/* TIMELINE */
+.timeline{display:flex;flex-direction:column;border-left:1px solid var(--amber-border);margin-left:.4rem}
+.tl-item{position:relative;padding:0 0 2.25rem 2rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:'';position:absolute;left:-6px;top:.45rem;width:11px;height:11px;border-radius:50%;background:var(--bg-card);border:2px solid var(--amber)}
+.tl-item.now::before{background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.tl-when{font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.08em;text-transform:uppercase}
+.tl-org{font-family:var(--display);font-size:1.05rem;font-weight:700;margin-top:.2rem}
+.tl-role{font-size:.85rem;color:var(--slate);margin-top:.1rem}
+.tl-achieve{font-size:.84rem;color:var(--white);opacity:.85;margin-top:.5rem;line-height:1.6;max-width:680px}
+.edu-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.edu{background:var(--bg-card2);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem}
+.edu-k{font-family:var(--mono);font-size:.64rem;color:var(--amber);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.35rem}
+.edu-v{font-size:.88rem;font-weight:600}
+.edu-s{font-size:.78rem;color:var(--slate);margin-top:.15rem}
 
-/* TOOLS */
-.tools-section{background:var(--bg-card)}
-.tools-cats{display:flex;flex-direction:column;gap:2.5rem}
-.tools-cat-title{font-family:var(--display);font-weight:700;font-size:.85rem;color:var(--amber);text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem}
-.tools-row{display:flex;flex-wrap:wrap;gap:.6rem}
-.tool-pill{display:flex;align-items:center;gap:.5rem;background:var(--bg-card2);border:1px solid var(--border);border-radius:8px;padding:.6rem 1rem;transition:border-color .2s}
-.tool-pill:hover{border-color:var(--amber-border)}
-.tool-pill-icon{font-size:.95rem}
-.tool-pill-name{font-size:.82rem;font-weight:500;color:var(--white)}
-.tool-pill-role{font-size:.7rem;color:var(--slate-dim)}
+/* METHOD */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.step{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem}
+.step-n{font-family:var(--mono);font-size:.72rem;color:var(--amber);letter-spacing:.1em}
+.step-t{font-family:var(--display);font-size:1.1rem;font-weight:700;margin:.4rem 0 .6rem}
+.step-d{font-size:.85rem;color:var(--slate);line-height:1.65}
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.25rem}
+.principle{display:flex;gap:.9rem;align-items:flex-start;background:var(--bg-card2);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem}
+.principle-i{font-size:1.1rem;flex-shrink:0;margin-top:.05rem}
+.principle-t{font-size:.9rem;font-weight:600}
+.principle-d{font-size:.8rem;color:var(--slate);margin-top:.15rem;line-height:1.55}
+.formats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.25rem}
+.format{border:1px dashed var(--amber-border);border-radius:10px;padding:1.1rem 1.25rem}
+.format-t{font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--amber)}
+.format-d{font-size:.82rem;color:var(--slate);margin-top:.25rem;line-height:1.55}
+
+/* LAB */
+.filter-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.filter-tab{font-family:var(--mono);font-size:.72rem;font-weight:500;padding:.45rem 1rem;border-radius:20px;border:1px solid var(--border);color:var(--slate);background:transparent;cursor:pointer;transition:all .2s;letter-spacing:.04em}
+.filter-tab:hover{border-color:var(--amber-border);color:var(--amber)}
+.filter-tab.active{background:var(--amber);border-color:var(--amber);color:#000;font-weight:700}
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.lab-card{background:var(--bg-card2);border:1px solid var(--border);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column;gap:.55rem;transition:border-color .2s}
+.lab-card:hover{border-color:var(--amber-border)}
+.lab-card.hidden{display:none}
+.lab-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.lab-icon{font-size:1.15rem}
+.lab-title{font-family:var(--display);font-size:.92rem;font-weight:700;line-height:1.3}
+.lab-desc{font-size:.8rem;color:var(--slate);line-height:1.55}
+.lab-tags{font-family:var(--mono);font-size:.6rem;color:var(--slate-dim);margin-top:auto;padding-top:.5rem}
+.tools-line{margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border)}
+.tools-line-title{font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.9rem}
+.tools-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.tool-pill{font-size:.78rem;color:var(--white);background:var(--bg-card2);border:1px solid var(--border);border-radius:8px;padding:.4rem .8rem}
 
 /* QUOTE */
 .quote-wrap{background:linear-gradient(135deg,rgba(245,158,11,.08) 0%,transparent 60%);border-top:1px solid var(--amber-border);border-bottom:1px solid var(--amber-border);padding:4rem 2rem;text-align:center}
 .quote-inner{max-width:720px;margin:0 auto}
-blockquote{font-family:var(--display);font-size:clamp(1rem,2.2vw,1.3rem);font-weight:600;line-height:1.65;color:var(--white);margin-bottom:1.5rem}
+blockquote{font-family:var(--display);font-size:clamp(1rem,2.2vw,1.3rem);font-weight:600;line-height:1.65;color:var(--white)}
 blockquote em{font-style:normal;color:var(--amber)}
-.quote-author{font-family:var(--mono);font-size:.75rem;color:var(--slate);letter-spacing:.06em}
+
+/* CONTACT */
+.contact{text-align:center}
+.contact .section-sub{margin:0 auto}
+.contact-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
 
 /* FOOTER */
 footer{padding:2rem;text-align:center;font-size:.8rem;color:var(--slate-dim);border-top:1px solid var(--border)}
@@ -160,24 +180,26 @@ footer a:hover{color:var(--amber)}
 /* REVEAL */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
 .reveal.visible{opacity:1;transform:none}
-.d1{transition-delay:.05s}.d2{transition-delay:.1s}.d3{transition-delay:.15s}.d4{transition-delay:.2s}
+.d1{transition-delay:.05s}.d2{transition-delay:.1s}.d3{transition-delay:.15s}
 
 /* MOBILE */
+@media(max-width:860px){
+  .case-card.featured{grid-template-columns:1fr;gap:1rem}
+  .steps,.principles,.formats,.edu-row{grid-template-columns:1fr}
+}
 @media(max-width:768px){
   .hero{grid-template-columns:1fr;padding:6rem 1.5rem 3rem;gap:2.5rem;text-align:center}
   .hero-sub{margin:0 auto 2rem}
-  .hero-actions{justify-content:center}
+  .hero-actions,.hero-areas{justify-content:center}
   .hero-right{order:-1}
   .hero-photo-wrap{width:150px;height:150px}
   .hero-photo,.hero-photo-ring{width:150px;height:150px}
   .nav-links{display:none}
-  .projects-grid{grid-template-columns:1fr}
-  .skills-grid{grid-template-columns:1fr}
+  .cases-grid{grid-template-columns:1fr}
   .section{padding:3.5rem 1.25rem}
 }
 @media(prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
-  .cursor{animation:none}
   .hero-photo-ring{animation:none}
 }
 </style>
@@ -188,29 +210,30 @@ footer a:hover{color:var(--amber)}
 <nav>
   <a class="nav-logo" href="#">Darío<span>.</span>Nocioni</a>
   <ul class="nav-links">
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#tools">Stack</a></li>
-    <li><a href="https://www.linkedin.com/in/darionocioni/" target="_blank">LinkedIn</a></li>
+    <li><a href="#casos">Casos</a></li>
+    <li><a href="#trayectoria">Trayectoria</a></li>
+    <li><a href="#metodo">Cómo trabajo</a></li>
+    <li><a href="#laboratorio">Laboratorio IA</a></li>
   </ul>
-  <a class="nav-cta" href="https://www.linkedin.com/in/darionocioni/" target="_blank">Connect ↗</a>
+  <a class="nav-cta" href="#contacto">Contacto</a>
 </nav>
 
 <!-- HERO -->
 <div style="background:radial-gradient(ellipse 60% 50% at 80% 50%,rgba(245,158,11,.07) 0%,transparent 70%)">
 <div class="hero">
   <div class="hero-left">
-    <div class="hero-eyebrow">AI Applied Portfolio · June 2026</div>
-    <h1>I don't talk<br>about AI.<br><em>I build with it.</em></h1>
-    <p class="hero-sub">Digital commerce executive with 15+ years in retail, fintech, and education across LATAM. Currently applying AI to build products, automate operations, and run leaner — without a traditional technical team.</p>
+    <div class="hero-eyebrow">Consultor en Estrategia y Operaciones · IA aplicada</div>
+    <h1>Estrategia que se ejecuta.<br><em>Operaciones que funcionan.</em></h1>
+    <p class="hero-sub">15+ años liderando negocios digitales en retail, fintech y educación en Latinoamérica. Hoy trabajo con empresas y startups en estrategia, rediseño de procesos e IA aplicada: del diagnóstico a la implementación, con datos reales.</p>
     <div class="hero-actions">
-      <a class="btn-primary" href="#projects">See the work</a>
-      <a class="btn-secondary" href="https://www.linkedin.com/in/darionocioni/" target="_blank">LinkedIn profile</a>
+      <a class="btn-primary" href="#casos">Ver casos</a>
+      <a class="btn-secondary" href="#contacto">Conversemos</a>
     </div>
-    <p style="font-size:.78rem;color:var(--slate-dim);margin-top:1.25rem;font-family:var(--mono);letter-spacing:.03em">Open to → GM &nbsp;·&nbsp; Head of Digital &nbsp;·&nbsp; AI Product Lead &nbsp;·&nbsp; Digital Transformation</p>
-    <div class="terminal">
-      <div class="terminal-bar"><div class="td td-r"></div><div class="td td-y"></div><div class="td td-g"></div></div>
-      <div class="terminal-line"><span class="t-prompt">dario@ai-portfolio</span>:<span style="color:#FEBC2E">~</span>$ <span class="t-cmd" id="typed"></span><span class="cursor"></span></div>
+    <div class="hero-areas">
+      <span class="hero-area">Estrategia y go-to-market</span>
+      <span class="hero-area">Procesos y operaciones</span>
+      <span class="hero-area">E-commerce y canales digitales</span>
+      <span class="hero-area">IA y automatización</span>
     </div>
   </div>
   <div class="hero-right">
@@ -220,507 +243,334 @@ footer a:hover{color:var(--amber)}
       <div class="hero-photo-dot"></div>
     </div>
     <div class="hero-stats">
-      <div class="hero-stat"><div class="hero-stat-num">25+</div><div class="hero-stat-label">Projects built</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">6</div><div class="hero-stat-label">Application domains</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">Live products</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">35+</div><div class="hero-stat-label">Script versions (one project)</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">Años en negocios digitales</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">Casos de consultoría</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">Proyectos de IA construidos</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">Países en LATAM</div></div>
     </div>
   </div>
 </div>
 </div>
 
-<!-- ABOUT STRIP -->
-<div style="background:var(--bg-card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:2rem">
-  <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem">
-    <div>
-      <div style="font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.1em;margin-bottom:.5rem;text-transform:uppercase">Background</div>
-      <div style="font-size:.9rem;font-weight:600;color:var(--white)">15+ years · Digital Commerce</div>
-      <div style="font-size:.82rem;color:var(--slate);margin-top:.25rem">Retail · Fintech · EdTech · LATAM</div>
-    </div>
-    <div>
-      <div style="font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.1em;margin-bottom:.5rem;text-transform:uppercase">Education</div>
-      <div style="font-size:.9rem;font-weight:600;color:var(--white)">CEIBS Global EMBA 2024</div>
-      <div style="font-size:.82rem;color:var(--slate);margin-top:.25rem">Shanghai · Class of 2024</div>
-    </div>
-    <div>
-      <div style="font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.1em;margin-bottom:.5rem;text-transform:uppercase">Based in</div>
-      <div style="font-size:.9rem;font-weight:600;color:var(--white)">Santiago, Chile</div>
-      <div style="font-size:.82rem;color:var(--slate);margin-top:.25rem">Open to regional &amp; global roles</div>
-    </div>
-  </div>
-</div>
-
-<!-- PROJECTS -->
-<section class="section" id="projects" style="background:var(--bg)">
+<!-- CASOS -->
+<section class="section" id="casos">
   <div class="section-inner">
     <div class="section-header reveal">
-      <div class="eyebrow">What I've Built</div>
-      <h2 class="section-title">Real projects. Real data.<br>Real constraints.</h2>
-      <p class="section-sub">Filter by domain to find what's most relevant to you.</p>
+      <div class="eyebrow">Casos de consultoría</div>
+      <h2 class="section-title">Problemas reales.<br>Intervenciones concretas.</h2>
+      <p class="section-sub">Cada caso sigue la misma lógica: entender el problema con datos, intervenir donde más impacta y dejar una forma clara de medirlo.</p>
+    </div>
+
+    <div class="cases-grid">
+
+      <!-- HOSPITALIDAD -->
+      <article class="case-card featured reveal">
+        <div class="case-head">
+          <div class="case-meta"><span class="case-sector">Hospitalidad · Santiago</span><span class="badge badge-live">● En curso</span></div>
+          <h3 class="case-title">Rediseño del proceso de facturación B2B</h3>
+          <div class="card-tags" style="margin-top:.5rem"><span class="tag">Mapeo de procesos</span><span class="tag">Gestión del cambio</span><span class="tag">Agentes IA supervisados</span><span class="tag">PMS hotelero</span></div>
+        </div>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problema</div>
+            <div class="case-block-text">Diferencias entre órdenes de compra y facturas de clientes corporativos retrasaban la cobranza y consumían horas del equipo, en un negocio con tarifas planas y costos laborales al alza.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervención</div>
+            <div class="case-block-text">Levantamiento del proceso junto al equipo, tipología de casos y diagrama de flujo validado. Hoja de ruta por etapas: primero soluciones simples de alto impacto, luego automatización con agentes supervisados por personas sobre el sistema de gestión hotelera existente.</div>
+          </div>
+          <div class="case-result"><strong>Cómo se mide:</strong> días entre el check-out del huésped y el envío de la factura. Un solo indicador que el equipo entiende y puede gestionar.</div>
+        </div>
+      </article>
+
+      <!-- LEGALTECH -->
+      <article class="case-card reveal">
+        <div class="case-meta"><span class="case-sector">Legaltech · Startup</span><span class="badge badge-practice">◆ Consultoría estratégica</span></div>
+        <h3 class="case-title">Go-to-market y modelo de negocio</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problema</div>
+            <div class="case-block-text">Una startup legaltech necesitaba ordenar su salida al mercado: a quién vender primero, por qué canal y cómo cobrar.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervención</div>
+            <div class="case-block-text">Asesoría en estrategia de go-to-market y diseño del modelo de negocio.</div>
+          </div>
+        </div>
+        <div class="card-tags"><span class="tag">Go-to-market</span><span class="tag">Modelo de negocio</span><span class="tag">Cliente confidencial</span></div>
+      </article>
+
+      <!-- ARCHIVO FENIX -->
+      <article class="case-card reveal d1">
+        <div class="case-meta"><span class="case-sector">Retail · Neumáticos</span><span class="badge badge-prod">✓ En producción</span></div>
+        <h3 class="case-title">Pipeline automático de precios</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problema</div>
+            <div class="case-block-text">Fijar precios de 2.203 SKUs de dos distribuidores para Mercado Libre era un proceso manual de una hora, con riesgo de error.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervención</div>
+            <div class="case-block-text">Motor de precios con 6 parámetros (margen, flete, IVA, comisión, markup y descuento) y salida automática lista para carga masiva.</div>
+          </div>
+          <div class="case-result"><strong>1 hora → 5 minutos.</strong> Proceso reproducible y auditable, en uso por el cliente.</div>
+        </div>
+        <div class="card-tags"><span class="tag">Automatización</span><span class="tag">Pricing</span><span class="tag">Mercado Libre</span></div>
+      </article>
+
+      <!-- KGC -->
+      <article class="case-card reveal">
+        <div class="case-meta"><span class="case-sector">Consumo · Salud</span><span class="badge badge-prod">✓ En vivo</span></div>
+        <h3 class="case-title">Entrada al mercado y e-commerce de KGC en Chile</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problema</div>
+            <div class="case-block-text">Korea Ginseng Corporation necesitaba una ruta para entrar a Chile: canales, precios y un modelo rentable para su distribuidor.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervención</div>
+            <div class="case-block-text">Investigación de canales (farmacias, marketplaces, distribuidores), benchmark de precios, modelo P&amp;L del distribuidor y e-commerce completo con pago en línea.</div>
+          </div>
+          <div class="case-result"><strong>Tienda en vivo con ventas reales</strong>, campaña a 180 leads y plan a 3 años. Proyecto capstone del CEIBS Global EMBA.</div>
+        </div>
+        <a class="card-link" href="https://ginseng.emproquim.cl" target="_blank" rel="noopener">ginseng.emproquim.cl</a>
+        <div class="card-tags"><span class="tag">Market entry</span><span class="tag">E-commerce</span><span class="tag">Modelo financiero</span></div>
+      </article>
+
+      <!-- GAIA WAVES -->
+      <article class="case-card reveal d1">
+        <div class="case-meta"><span class="case-sector">Retail DTC · Moda infantil</span><span class="badge badge-prod">✓ Entregado</span></div>
+        <h3 class="case-title">Diagnóstico de embudo antes de escalar publicidad</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problema</div>
+            <div class="case-block-text">La marca quería crecer aumentando su inversión en anuncios.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervención</div>
+            <div class="case-block-text">Análisis del embudo con datos reales de ventas y tributarios: conversión de 0,93% y 93% de abandono de carro.</div>
+          </div>
+          <div class="case-result"><strong>Se evitó quemar caja:</strong> el costo de adquisición (~$30 mil) superaba la utilidad bruta por pedido (~$18 mil). Plan de crecimiento con 54 actividades para corregir conversión primero.</div>
+        </div>
+        <div class="card-tags"><span class="tag">CRO</span><span class="tag">Unit economics</span><span class="tag">Plan de crecimiento</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRAYECTORIA -->
+<section class="section" id="trayectoria" style="background:var(--bg-card)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">Trayectoria</div>
+      <h2 class="section-title">15 años del lado<br>de quien ejecuta.</h2>
+      <p class="section-sub">Antes de asesorar, lideré equipos, presupuestos y lanzamientos en retail, fintech, educación y marketplaces.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item now">
+        <div class="tl-when">Hoy</div>
+        <div class="tl-org">Consultor independiente</div>
+        <div class="tl-role">Estrategia, operaciones e IA aplicada</div>
+        <div class="tl-achieve">Consultoría a empresas y startups en hospitalidad, legaltech, retail y consumo, más un laboratorio propio de productos y automatizaciones con IA.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">2022 – 2025</div>
+        <div class="tl-org">SMU (Unimarc · Alvi)</div>
+        <div class="tl-role">Head of E-Commerce Strategy</div>
+        <div class="tl-achieve">Responsable del P&amp;L del canal digital y de más de 20 iniciativas estratégicas en paralelo. Rediseño del modelo de fulfillment: costo de ~30% a ~20% de las ventas.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">LATAM</div>
+        <div class="tl-org">Edenred · Fleet &amp; Mobility</div>
+        <div class="tl-role">Director Regional</div>
+        <div class="tl-achieve">Puente entre la casa matriz en París y los gerentes de Brasil, Argentina, México y Colombia. Alianzas estratégicas, evaluación de M&amp;A y lanzamiento de plataformas multipaís.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">Educación superior</div>
+        <div class="tl-org">UNIACC</div>
+        <div class="tl-role">Vicerrector de Admisión y Marketing</div>
+        <div class="tl-achieve">Reestructuración comercial apoyada en CRM: ingresos con 25% de crecimiento anual compuesto y ciclo de venta reducido a la mitad.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">Marketplace</div>
+        <div class="tl-org">Groupon</div>
+        <div class="tl-role">City Manager</div>
+        <div class="tl-achieve">Lanzamientos desde cero en Argentina y Chile.</div>
+      </div>
+    </div>
+    <div class="edu-row reveal">
+      <div class="edu"><div class="edu-k">MBA</div><div class="edu-v">CEIBS Global Executive MBA</div><div class="edu-s">Shanghai · Cohorte 2024 · Foco en IA aplicada</div></div>
+      <div class="edu"><div class="edu-k">Magíster</div><div class="edu-v">Máster en TI y Gestión</div><div class="edu-s">Pontificia Universidad Católica de Chile</div></div>
+      <div class="edu"><div class="edu-k">Pregrado</div><div class="edu-v">Licenciatura en Economía</div><div class="edu-s">Universidad de San Andrés, Argentina</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- METODO -->
+<section class="section" id="metodo">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">Cómo trabajo</div>
+      <h2 class="section-title">Simple, medible<br>y por etapas.</h2>
+      <p class="section-sub">No parto con una solución. Parto entendiendo el negocio con el equipo que lo opera todos los días.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <div class="step-t">Diagnóstico</div>
+        <div class="step-d">Levanto el proceso o la estrategia con las personas que lo ejecutan y con datos reales, no con supuestos. Defino un indicador simple de éxito.</div>
+      </div>
+      <div class="step reveal d1">
+        <div class="step-n">02</div>
+        <div class="step-t">Piloto</div>
+        <div class="step-d">Pruebo primero las soluciones más simples y de mayor impacto. Si hace falta tecnología o IA, la construyo y la valido en pequeño.</div>
+      </div>
+      <div class="step reveal d2">
+        <div class="step-n">03</div>
+        <div class="step-t">Escalar y transferir</div>
+        <div class="step-d">Lo que funciona se documenta, se automatiza donde conviene y queda en manos del equipo, con capacitación incluida.</div>
+      </div>
+    </div>
+    <div class="principles">
+      <div class="principle reveal"><div class="principle-i">📊</div><div><div class="principle-t">Datos reales por sobre benchmarks</div><div class="principle-d">Cada recomendación se valida con información del propio negocio: ventas, tributaria, operación.</div></div></div>
+      <div class="principle reveal d1"><div class="principle-i">🤝</div><div><div class="principle-t">IA con supervisión humana</div><div class="principle-d">La IA acelera el trabajo; las decisiones y el control quedan en el equipo.</div></div></div>
+      <div class="principle reveal"><div class="principle-i">🧩</div><div><div class="principle-t">Sobre los sistemas que ya existen</div><div class="principle-d">Antes de sumar herramientas nuevas, aprovecho las que el equipo ya usa.</div></div></div>
+      <div class="principle reveal d1"><div class="principle-i">🛠️</div><div><div class="principle-t">Construyo, no solo recomiendo</div><div class="principle-d">Puedo pasar de la estrategia al prototipo funcional sin depender de un equipo técnico.</div></div></div>
+    </div>
+    <div class="formats">
+      <div class="format reveal"><div class="format-t">Proyecto acotado</div><div class="format-d">Un problema, un alcance y un entregable definidos: diagnóstico, estrategia o automatización.</div></div>
+      <div class="format reveal d1"><div class="format-t">Acompañamiento part-time</div><div class="format-d">Presencia recurrente junto al equipo, por horas, para implementar y sostener el cambio.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LABORATORIO -->
+<section class="section" id="laboratorio" style="background:var(--bg-card)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">Laboratorio de IA</div>
+      <h2 class="section-title">Lo que construyo<br>para aprender haciendo.</h2>
+      <p class="section-sub">Productos, automatizaciones y agentes desarrollados con IA. Es donde pruebo las herramientas antes de llevarlas a un cliente.</p>
     </div>
 
     <div class="filter-tabs reveal">
-      <button class="filter-tab active" data-filter="all">All projects</button>
-      <button class="filter-tab" data-filter="product">📱 Product & Apps</button>
-      <button class="filter-tab" data-filter="ecommerce">🛒 E-Commerce</button>
-      <button class="filter-tab" data-filter="automation">⚙️ Automation</button>
-      <button class="filter-tab" data-filter="strategy">📊 Strategy & AI</button>
-      <button class="filter-tab" data-filter="agents">🔌 Agents & MCPs</button>
+      <button class="filter-tab active" data-filter="all">Todos</button>
+      <button class="filter-tab" data-filter="product">📱 Productos</button>
+      <button class="filter-tab" data-filter="automation">⚙️ Automatización</button>
+      <button class="filter-tab" data-filter="agents">🔌 Agentes y MCPs</button>
+      <button class="filter-tab" data-filter="strategy">📊 Estrategia</button>
     </div>
 
-    <div class="projects-grid">
-      <!-- ARCHIVO FENIX -->
-      <div class="project-card reveal" data-cat="automation">
-        <div class="card-top">
-          <div class="card-icon">🔥</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ In production</span><span class="badge badge-cat">Automation</span></div>
-        </div>
-        <div class="card-title">Archivo Fénix — Pricing Pipeline</div>
-        <div class="card-desc">Automated pricing system for a Chilean tire retailer. Replaced a 1-hour manual process with a 5-minute reproducible, auditable pipeline.</div>
-        <div style="background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:8px;padding:.6rem 1rem;font-family:var(--mono);font-size:.72rem;color:var(--amber);font-weight:600">⏱ 1 hour → 5 minutes &nbsp;·&nbsp; Client in production</div>
-        <div class="card-points">
-          <div class="card-point">2,203 SKUs from 2 distributors (Bridgestone, Neumachile)</div>
-          <div class="card-point">6-parameter pricing engine: margin, freight, VAT, ML commission, markup, discount</div>
-          <div class="card-point">Auto-email outputs ready for Mercado Libre bulk upload</div>
-          <div class="card-point">35+ iterated versions with Claude as pair-programmer</div>
-        </div>
-        <div class="card-tags"><span class="tag">Google Apps Script</span><span class="tag">Python/Pandas</span><span class="tag">MercadoLibre API</span><span class="tag">openpyxl</span></div>
+    <div class="lab-grid">
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">🎾</span><span class="badge badge-prod">✓ En vivo</span></div>
+        <div class="lab-title">Tennis Memory</div>
+        <div class="lab-desc">SaaS deportivo: diario de entrenamiento con análisis histórico y recomendaciones previas a cada partido generadas con IA.</div>
+        <a class="card-link" href="https://tennismemory.com" target="_blank" rel="noopener">tennismemory.com</a>
+        <div class="lab-tags">React · OpenAI API · Supabase</div>
       </div>
-
-      <!-- GINSENG ECOMMERCE -->
-      <div class="project-card reveal d1" data-cat="ecommerce">
-        <div class="card-top">
-          <div class="card-icon">🌿</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Live</span><span class="badge badge-cat">E-Commerce</span></div>
-        </div>
-        <div class="card-title">KGC Ginseng — Full E-Commerce</div>
-        <div class="card-desc">Complete e-commerce build for Korea Ginseng Corporation in Chile. From HTML redesign to payment gateway — live with real inventory and real sales.</div>
-        <div style="background:var(--green-dim);border:1px solid rgba(16,185,129,.2);border-radius:8px;padding:.6rem 1rem;font-family:var(--mono);font-size:.72rem;color:#34D399;font-weight:600">✓ Live · Real sales · 180 leads · 10.7% open rate</div>
-        <div class="card-points">
-          <div class="card-point">MercadoPago Checkout Pro with test/prod toggle</div>
-          <div class="card-point">EmailJS order notifications (distributor + customer)</div>
-          <div class="card-point">Email campaign: 180 leads · 10.7% open rate</div>
-          <div class="card-point">P&L model: 3-year plan · 2.4x ROAS Meta Ads</div>
-        </div>
-        <a class="card-link" href="https://ginseng.emproquim.cl" target="_blank">ginseng.emproquim.cl</a>
-        <div class="card-tags"><span class="tag">HTML/CSS</span><span class="tag">PHP</span><span class="tag">MercadoPago API</span><span class="tag">EmailJS</span><span class="tag">Mailchimp</span><span class="tag">GTM</span></div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">🐧</span><span class="badge badge-prod">✓ En vivo</span></div>
+        <div class="lab-title">Refuerza</div>
+        <div class="lab-desc">App de práctica de matemáticas tipo Duolingo para niños de 1° a 8° básico, con ejercicios generados por IA según el currículum chileno.</div>
+        <a class="card-link" href="https://refuerza-k16u.vercel.app/" target="_blank" rel="noopener">refuerza-k16u.vercel.app</a>
+        <div class="lab-tags">React · Anthropic API · PWA</div>
       </div>
-
-      <!-- GAIA WAVES -->
-      <div class="project-card reveal d1" data-cat="strategy">
-        <div class="card-top">
-          <div class="card-icon">🌊</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Delivered</span><span class="badge badge-cat">Strategy</span></div>
-        </div>
-        <div class="card-title">Gaia Waves — CRO & Growth Plan</div>
-        <div class="card-desc">Funnel diagnosis for a Chilean DTC children's clothing brand. AI-assisted analysis proved that scaling ads would burn cash before fixing conversion.</div>
-        <div style="background:var(--blue-dim);border:1px solid rgba(59,130,246,.2);border-radius:8px;padding:.6rem 1rem;font-family:var(--mono);font-size:.72rem;color:#60A5FA;font-weight:600">→ Prevented premature ad spend · Decision backed by real data</div>
-        <div class="card-points">
-          <div class="card-point">Conversion rate: 0.93% · Cart abandonment: 93%</div>
-          <div class="card-point">CAC (~CLP 30K) exceeded gross profit (~CLP 18K) — don't scale yet</div>
-          <div class="card-point">9-section growth plan + 54-activity Gantt + 3 weekly CRO audits</div>
-        </div>
-        <div class="card-tags"><span class="tag">Jumpseller data</span><span class="tag">SII revenue data</span><span class="tag">Funnel modeling</span><span class="tag">Excel</span></div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">⭐</span><span class="badge badge-prod">✓ En vivo</span></div>
+        <div class="lab-title">Mi Álbum Mundial 2026</div>
+        <div class="lab-desc">App para que niños registren e intercambien láminas del Mundial vía QR. Diseñada con un usuario real y privacidad por diseño.</div>
+        <a class="card-link" href="https://mi-album-canje.lovable.app" target="_blank" rel="noopener">mi-album-canje.lovable.app</a>
+        <div class="lab-tags">Lovable · React · Supabase</div>
       </div>
-
-      <!-- TENNIS MEMORY -->
-      <div class="project-card reveal" data-cat="product">
-        <div class="card-top">
-          <div class="card-icon">🎾</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Live</span><span class="badge badge-cat">Product</span></div>
-        </div>
-        <div class="card-title">Tennis Memory</div>
-        <div class="card-desc">AI-powered sports SaaS. Training journal with session logging, historical performance analysis, and automatic pre-match recommendations.</div>
-        <div class="card-points">
-          <div class="card-point">OpenAI GPT-4 for coaching insights</div>
-          <div class="card-point">Supabase Auth + Edge Functions</div>
-          <div class="card-point">Garmin integration in progress</div>
-        </div>
-        <a class="card-link" href="https://tennismemory.com" target="_blank">tennismemory.com</a>
-        <div class="card-tags"><span class="tag">Lovable</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">OpenAI API</span><span class="tag">Supabase</span><span class="tag">Resend</span></div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">📚</span><span class="badge badge-practice">◆ MVP</span></div>
+        <div class="lab-title">Mis Clases Pro</div>
+        <div class="lab-desc">CRM simple para profesores y entrenadores: alumnos, clases, pagos y asistencia en un solo lugar.</div>
+        <a class="card-link" href="https://misclasespro.lovable.app" target="_blank" rel="noopener">misclasespro.lovable.app</a>
+        <div class="lab-tags">Lovable · Supabase · Codex</div>
       </div>
-
-      <!-- ALBUM MUNDIAL -->
-      <div class="project-card reveal d1" data-cat="product">
-        <div class="card-top">
-          <div class="card-icon">⭐</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Live</span><span class="badge badge-cat">Product</span></div>
-        </div>
-        <div class="card-title">Mi Álbum Mundial 2026</div>
-        <div class="card-desc">Web app for kids to track their World Cup sticker collection. Built with Mateo (real user, real feedback loop). Privacy-first design for minors.</div>
-        <div class="card-points">
-          <div class="card-point">979 stickers across 48 teams + FWC cards</div>
-          <div class="card-point">Trade matching between friends via QR</div>
-          <div class="card-point">Printable sheet for school recess</div>
-          <div class="card-point">No chat, no location, no photos — safe by design</div>
-        </div>
-        <a class="card-link" href="https://mi-album-canje.lovable.app" target="_blank">mi-album-canje.lovable.app</a>
-        <div class="card-tags"><span class="tag">Lovable</span><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">qrcode.react</span><span class="tag">CSS print</span></div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">😴</span><span class="badge badge-practice">◆ MVP</span></div>
+        <div class="lab-title">TurnosAlerta</div>
+        <div class="lab-desc">Producto B2B para reducir la fatiga de trabajadores por turnos, con recomendaciones de sueño y energía según su calendario.</div>
+        <a class="card-link" href="https://turnosalerta.lovable.app" target="_blank" rel="noopener">turnosalerta.lovable.app</a>
+        <div class="lab-tags">Lovable · Codex</div>
       </div>
-
-      <!-- REFUERZA -->
-      <div class="project-card reveal d2" data-cat="product">
-        <div class="card-top">
-          <div class="card-icon">🐧</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Live</span><span class="badge badge-cat">Product</span></div>
-        </div>
-        <div class="card-title">Refuerza — EdTech Platform</div>
-        <div class="card-desc">Duolingo-style math practice app for Chilean kids (1°–8° Básico). AI-generated exercises aligned to the Chilean curriculum. Installable as Android PWA.</div>
-        <div class="card-points">
-          <div class="card-point">Anthropic API for exercise generation</div>
-          <div class="card-point">Gamification: streaks, XP, Humboldt penguin mascot</div>
-          <div class="card-point">Deployed via GitHub + Vercel without writing code</div>
-        </div>
-        <a class="card-link" href="https://refuerza-k16u.vercel.app/" target="_blank">refuerza-k16u.vercel.app</a>
-        <div class="card-tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Anthropic API</span><span class="tag">GitHub</span><span class="tag">Vercel</span><span class="tag">PWA</span></div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">🧪</span><span class="badge badge-prod">✓ En vivo</span></div>
+        <div class="lab-title">JungKwanJang · Validación fake-door</div>
+        <div class="lab-desc">Landing para validar demanda de ginseng rojo coreano antes de comprometer inventario, con conversión vía WhatsApp.</div>
+        <a class="card-link" href="https://jungkwanjang.lovable.app" target="_blank" rel="noopener">jungkwanjang.lovable.app</a>
+        <div class="lab-tags">Lovable · Meta Ads · WhatsApp</div>
       </div>
-
-      <!-- CRM PROFESORES -->
-      <div class="project-card reveal d3" data-cat="product">
-        <div class="card-top">
-          <div class="card-icon">📚</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ MVP</span><span class="badge badge-cat">Product</span></div>
-        </div>
-        <div class="card-title">Mis Clases Pro — Teacher CRM</div>
-        <div class="card-desc">Simple CRM for teachers, tennis coaches, and tutors who manage students, classes, payments, and attendance through WhatsApp and scattered notes.</div>
-        <div class="card-points">
-          <div class="card-point">Students, classes, payments, attendance tracking</div>
-          <div class="card-point">Voice input concept for coaches</div>
-          <div class="card-point">v2.0 roadmap with Codex-assisted repo review</div>
-        </div>
-        <a class="card-link" href="https://misclasespro.lovable.app" target="_blank">misclasespro.lovable.app</a>
-        <div class="card-tags"><span class="tag">Lovable</span><span class="tag">GitHub</span><span class="tag">Supabase</span><span class="tag">Codex</span></div>
+      <div class="lab-card" data-cat="automation">
+        <div class="lab-top"><span class="lab-icon">💳</span><span class="badge badge-prod">✓ En uso</span></div>
+        <div class="lab-title">Conciliación de gastos desde cartolas</div>
+        <div class="lab-desc">Herramienta en el navegador que lee cartolas PDF de tres bancos chilenos y arma un dashboard mensual categorizado.</div>
+        <div class="lab-tags">Apps Script · Drive API · Regex</div>
       </div>
-
-      <!-- TURNOS ALERTA -->
-      <div class="project-card reveal" data-cat="product">
-        <div class="card-top">
-          <div class="card-icon">😴</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ MVP</span><span class="badge badge-cat">Product</span></div>
-        </div>
-        <div class="card-title">TurnosAlerta — Shift Worker Fatigue</div>
-        <div class="card-desc">B2B product helping companies reduce workplace fatigue for shift workers. Personalized sleep and energy recommendations based on shift calendar.</div>
-        <div class="card-points">
-          <div class="card-point">Inspired by Timeshifter, adapted for LATAM B2B</div>
-          <div class="card-point">Caffeine, melatonin, habits protocol by shift type</div>
-          <div class="card-point">MVP for HR, occupational doctors, and mining companies</div>
-        </div>
-        <a class="card-link" href="https://turnosalerta.lovable.app" target="_blank">turnosalerta.lovable.app</a>
-        <div class="card-tags"><span class="tag">Lovable</span><span class="tag">Codex</span><span class="tag">GitHub</span></div>
+      <div class="lab-card" data-cat="automation">
+        <div class="lab-top"><span class="lab-icon">📋</span><span class="badge badge-prod">✓ Aceptada por SII</span></div>
+        <div class="lab-title">Declaración F22 + calendario tributario</div>
+        <div class="lab-desc">Operación Renta 2026 completa bajo régimen semi integrado, calculada con IA. Más un calendario tributario público para 7 regímenes.</div>
+        <div class="lab-tags">Google Sheets · Apps Script · Claude</div>
       </div>
-
-      <!-- JUNGKWANJANG LANDING -->
-      <div class="project-card reveal d2" data-cat="ecommerce">
-        <div class="card-top">
-          <div class="card-icon">🧪</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Live</span><span class="badge badge-cat">E-Commerce</span></div>
-        </div>
-        <div class="card-title">JungKwanJang — Fake-Door Validation</div>
-        <div class="card-desc">Market validation landing page for Korean Red Ginseng in Chile before committing to inventory or distribution. AI-assisted copywriting and conversion flows.</div>
-        <div class="card-points">
-          <div class="card-point">WhatsApp-first conversion flow</div>
-          <div class="card-point">No visible pricing — interest-first approach</div>
-          <div class="card-point">Meta Ads evaluation + naming strategy</div>
-        </div>
-        <a class="card-link" href="https://jungkwanjang.lovable.app" target="_blank">jungkwanjang.lovable.app</a>
-        <div class="card-tags"><span class="tag">Lovable</span><span class="tag">Meta Ads</span><span class="tag">WhatsApp</span><span class="tag">Prompt engineering</span></div>
+      <div class="lab-card" data-cat="automation">
+        <div class="lab-top"><span class="lab-icon">📄</span><span class="badge badge-practice">◆ Práctico</span></div>
+        <div class="lab-title">Generación programática de documentos</div>
+        <div class="lab-desc">Informes Word y presentaciones PowerPoint generados con código, con tablas, estilos y datos reales.</div>
+        <div class="lab-tags">Node.js · docx · pptxgenjs</div>
       </div>
-
-      <!-- GASTOS FAMILIARES -->
-      <div class="project-card reveal d1" data-cat="automation">
-        <div class="card-top">
-          <div class="card-icon">💳</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ In use</span><span class="badge badge-cat">Automation</span></div>
-        </div>
-        <div class="card-title">Family Expense Reconciliation System</div>
-        <div class="card-desc">Browser-based tool (zero installations) that parses real PDF bank statements from 3 Chilean banks and produces a monthly household dashboard.</div>
-        <div class="card-points">
-          <div class="card-point">Parsers for Scotiabank, CMR Falabella, Banco Security</div>
-          <div class="card-point">30+ regex rules for Chilean merchant categorization</div>
-          <div class="card-point">PDF→text via Google Drive API (no Python, no Node)</div>
-        </div>
-        <div class="card-tags"><span class="tag">Google Apps Script</span><span class="tag">Google Drive API</span><span class="tag">FileReader API</span><span class="tag">Regex</span></div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">🤖</span><span class="badge badge-practice">◆ Arquitectura</span></div>
+        <div class="lab-title">Agente conversacional para distribuidora</div>
+        <div class="lab-desc">Arquitectura para que una distribuidora de bebidas consulte sus datos en español natural en vez de fórmulas de Excel.</div>
+        <div class="lab-tags">PostgreSQL · SQL · OpenAI API</div>
       </div>
-
-      <!-- TRIBUTARIO -->
-      <div class="project-card reveal d2" data-cat="automation">
-        <div class="card-top">
-          <div class="card-icon">📋</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Filed</span><span class="badge badge-cat">Automation</span></div>
-        </div>
-        <div class="card-title">F22 Tax Filing + Tax Calendar</div>
-        <div class="card-desc">Full Operación Renta 2026 cycle under Chile's Semi-Integrated Tax Regime. Filed and accepted by SII. Plus an interactive multi-regime tax calendar.</div>
-        <div class="card-points">
-          <div class="card-point">RLI, CPT, RAI, SAC calculated field by field with AI</div>
-          <div class="card-point">Folio N° 827166886 — zero tax payable</div>
-          <div class="card-point">Public tool: 7 Chilean tax regimes in Google Sheets</div>
-        </div>
-        <div class="card-tags"><span class="tag">Google Sheets</span><span class="tag">Apps Script</span><span class="tag">SII Portal</span><span class="tag">Claude</span></div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">🔌</span><span class="badge badge-prod">✓ Uso diario</span></div>
+        <div class="lab-title">MCPs de Google Workspace</div>
+        <div class="lab-desc">Gmail, Drive, Calendar y Gamma conectados a Claude para operar el día a día: correos, búsqueda de documentos y presentaciones.</div>
+        <div class="lab-tags">Gmail · Drive · Calendar · Gamma</div>
       </div>
-
-      <!-- GARMIN MCP -->
-      <div class="project-card reveal" data-cat="agents">
-        <div class="card-top">
-          <div class="card-icon">⌚</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Running</span><span class="badge badge-cat">Agents & MCPs</span></div>
-        </div>
-        <div class="card-title">Garmin MCP — Sports & Sleep Analysis</div>
-        <div class="card-desc">garmin-connect-mcp server configured on Windows 11, giving Claude access to 61 Garmin API tools. Natural language queries over real health and sports data.</div>
-        <div class="card-points">
-          <div class="card-point">Post-match tennis analysis: HR, calories, training load</div>
-          <div class="card-point">7-night sleep analysis: REM deficit detected (9% vs 21–31% optimal), SpO2 avg 92.8%</div>
-          <div class="card-point">Venue→session type pattern identified across 31 sessions</div>
-        </div>
-        <div class="card-tags"><span class="tag">garmin-connect-mcp</span><span class="tag">Claude Desktop</span><span class="tag">Node.js</span><span class="tag">JSON config</span></div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">⌚</span><span class="badge badge-prod">✓ Funcionando</span></div>
+        <div class="lab-title">Garmin MCP</div>
+        <div class="lab-desc">Servidor que da a Claude acceso a 61 herramientas de Garmin para analizar entrenamiento y descanso en lenguaje natural.</div>
+        <div class="lab-tags">garmin-connect-mcp · Node.js</div>
       </div>
-
-      <!-- GMAIL/DRIVE/CAL MCP -->
-      <div class="project-card reveal d1" data-cat="agents">
-        <div class="card-top">
-          <div class="card-icon">🔌</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Daily use</span><span class="badge badge-cat">Agents & MCPs</span></div>
-        </div>
-        <div class="card-title">Google Workspace MCPs</div>
-        <div class="card-desc">Gmail, Google Drive, Google Calendar, and Gamma MCPs connected to Claude Desktop for daily operations: email drafts, document search, recurring reminders, and presentations.</div>
-        <div class="card-points">
-          <div class="card-point">Gmail: HTML email drafts, job search thread tracking</div>
-          <div class="card-point">Calendar: recurring F29, DDJJ tax reminders</div>
-          <div class="card-point">Gamma MCP: presentations generated directly from Claude</div>
-          <div class="card-point">Claude for Chrome: SII portal automation</div>
-        </div>
-        <div class="card-tags"><span class="tag">Gmail MCP</span><span class="tag">Google Drive MCP</span><span class="tag">Calendar MCP</span><span class="tag">Gamma MCP</span><span class="tag">Claude for Chrome</span></div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">🧠</span><span class="badge badge-practice">◆ Práctico</span></div>
+        <div class="lab-title">Panel de discusión multi-LLM</div>
+        <div class="lab-desc">Tres agentes con roles distintos debaten una idea de negocio en rondas, con un moderador. Costo por corrida: ~US$0,07–0,19.</div>
+        <div class="lab-tags">Claude · GPT-4o · Gemini · DeepSeek</div>
       </div>
-
-      <!-- AI AGENT EXCEL -->
-      <div class="project-card reveal d2" data-cat="agents">
-        <div class="card-top">
-          <div class="card-icon">🤖</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ Architecture</span><span class="badge badge-cat">Agents & MCPs</span></div>
-        </div>
-        <div class="card-title">Conversational AI Agent for Distributor</div>
-        <div class="card-desc">Designed an agentic architecture that lets a beverage distributor query their business data in natural language instead of Excel formulas.</div>
-        <div class="card-points">
-          <div class="card-point">Excel → PostgreSQL → AI Agent → SQL → insight</div>
-          <div class="card-point">Questions like "which clients are buying less?" in plain Spanish</div>
-          <div class="card-point">Replicable framework for any SME with operational data</div>
-        </div>
-        <div class="card-tags"><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">OpenAI API</span><span class="tag">Natural language to SQL</span></div>
+      <div class="lab-card" data-cat="strategy">
+        <div class="lab-top"><span class="lab-icon">💊</span><span class="badge badge-practice">◆ Propuesta</span></div>
+        <div class="lab-title">Estrategia wellness para farmacia</div>
+        <div class="lab-desc">Propuesta para que una cadena farmacéutica chilena compita en suplementos frente a Amazon e iHerb.</div>
+        <div class="lab-tags">Estrategia de categoría · Marca propia</div>
       </div>
-
-      <!-- MULTI-LLM PANEL -->
-      <div class="project-card reveal d3" data-cat="agents">
-        <div class="card-top">
-          <div class="card-icon">🧠</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ Practical</span><span class="badge badge-cat">Agents & MCPs</span></div>
-        </div>
-        <div class="card-title">Multi-LLM Discussion Panel</div>
-        <div class="card-desc">Interactive artifact where 3 Claude instances with different personas debate a business idea in 3 rounds, with Claude as moderator. Used to stress-test Refuerza.</div>
-        <div class="card-points">
-          <div class="card-point">Roles: Growth Strategist, Financial Analyst, Product Lead</div>
-          <div class="card-point">Make.com blueprint for Claude + GPT-4o + Gemini + DeepSeek</div>
-          <div class="card-point">Cost per full run: ~$0.07–$0.19</div>
-        </div>
-        <div class="card-tags"><span class="tag">Claude API</span><span class="tag">OpenAI API</span><span class="tag">Gemini API</span><span class="tag">DeepSeek API</span><span class="tag">Make.com</span></div>
+      <div class="lab-card" data-cat="strategy">
+        <div class="lab-top"><span class="lab-icon">🎡</span><span class="badge badge-practice">◆ Diseño</span></div>
+        <div class="lab-title">Plataforma de ticketing B2B2C</div>
+        <div class="lab-desc">Diseño de un canal para vender entradas con descuento a través de empresas socias, con trazabilidad por socio.</div>
+        <div class="lab-tags">Diseño B2B2C · Product discovery</div>
       </div>
-
-      <!-- KGC MARKET ENTRY -->
-      <div class="project-card reveal" data-cat="strategy">
-        <div class="card-top">
-          <div class="card-icon">🌍</div>
-          <div class="card-badges"><span class="badge badge-prod">✓ Delivered</span><span class="badge badge-cat">Strategy</span></div>
-        </div>
-        <div class="card-title">KGC — Market Entry Strategy Chile & LATAM</div>
-        <div class="card-desc">AI-assisted market entry research for Korea Ginseng Corporation. From regulatory analysis to distributor P&L model — real deliverables for a real client.</div>
-        <div class="card-points">
-          <div class="card-point">Channel research: pharmacies, marketplaces, distributors</div>
-          <div class="card-point">Pricing benchmark vs Cruz Verde, Salcobrand, iHerb Chile</div>
-          <div class="card-point">Distributor P&L model with transfer price, MDF, MOQ assumptions</div>
-          <div class="card-point">CEIBS Global EMBA Capstone project</div>
-        </div>
-        <div class="card-tags"><span class="tag">AI market research</span><span class="tag">Excel modeling</span><span class="tag">GTM strategy</span><span class="tag">Consumer survey</span></div>
-      </div>
-
-      <!-- CRUZ VERDE -->
-      <div class="project-card reveal d2" data-cat="strategy">
-        <div class="card-top">
-          <div class="card-icon">💊</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ Executive</span><span class="badge badge-cat">Strategy</span></div>
-        </div>
-        <div class="card-title">Cruz Verde — Wellness E-Commerce Strategy</div>
-        <div class="card-desc">Strategic proposal for Cruz Verde to capture the wellness/supplements category against Amazon and iHerb. AI-assisted executive storytelling and slide design.</div>
-        <div class="card-points">
-          <div class="card-point">Right-to-win analysis vs international marketplaces</div>
-          <div class="card-point">Curated wellness missions vs open catalog approach</div>
-          <div class="card-point">Private label opportunity identification</div>
-        </div>
-        <div class="card-tags"><span class="tag">Category strategy</span><span class="tag">AI storytelling</span><span class="tag">PowerPoint prompts</span></div>
-      </div>
-
-      <!-- HAPPYLAND -->
-      <div class="project-card reveal d3" data-cat="strategy">
-        <div class="card-top">
-          <div class="card-icon">🎡</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ Design</span><span class="badge badge-cat">Strategy</span></div>
-        </div>
-        <div class="card-title">Happyland — B2B2C Ticketing Platform</div>
-        <div class="card-desc">Designed a platform for Happyland to sell discounted tickets through corporate partners (Entel, companies, compensation funds) with full tracking.</div>
-        <div class="card-points">
-          <div class="card-point">Partner → unique code lote → mini-site → redemption → tracking</div>
-          <div class="card-point">Per-partner sales reportability for B2B Sales Manager</div>
-          <div class="card-point">Slide-ready process flow designed with AI</div>
-        </div>
-        <div class="card-tags"><span class="tag">B2B2C design</span><span class="tag">Product discovery</span><span class="tag">AI process design</span></div>
-      </div>
-
-      <!-- VOIZE LATAM -->
-      <div class="project-card reveal" data-cat="strategy">
-        <div class="card-top">
-          <div class="card-icon">🏥</div>
-          <div class="card-badges"><span class="badge badge-explore">◎ Exploration</span><span class="badge badge-cat">Strategy</span></div>
-        </div>
-        <div class="card-title">Voize LATAM — Palliative Care AI</div>
-        <div class="card-desc">Strategic exploration of a voice-based clinical documentation product for LATAM palliative care and remote health, inspired by Voize (Germany).</div>
-        <div class="card-points">
-          <div class="card-point">Voice input for nurses and caregivers in remote settings</div>
-          <div class="card-point">Fewer consults, better data, better patient follow-up</div>
-          <div class="card-point">Adapted for low-connectivity zones in LATAM</div>
-        </div>
-        <div class="card-tags"><span class="tag">Voice AI</span><span class="tag">Healthcare</span><span class="tag">LATAM market</span><span class="tag">Business model</span></div>
-      </div>
-
-      <!-- PAIR PROGRAMMER DOCS -->
-      <div class="project-card reveal d1" data-cat="automation">
-        <div class="card-top">
-          <div class="card-icon">📄</div>
-          <div class="card-badges"><span class="badge badge-practice">◆ Practical</span><span class="badge badge-cat">Automation</span></div>
-        </div>
-        <div class="card-title">Programmatic Document Generation</div>
-        <div class="card-desc">4+ Word documents and 2+ PowerPoint decks generated programmatically via Node.js — not text exports, but formatted files with tables, styles, and real data injected from source files.</div>
-        <div class="card-points">
-          <div class="card-point">DS 977 regulatory report (EN + ES)</div>
-          <div class="card-point">Pharmacy pricing benchmark with tables</div>
-          <div class="card-point">KGC distributor deck (9 slides, brand palette)</div>
-          <div class="card-point">Archivo Fénix project report with real extracted metrics</div>
-        </div>
-        <div class="card-tags"><span class="tag">Node.js</span><span class="tag">docx lib</span><span class="tag">pptxgenjs</span><span class="tag">XML/EMU</span><span class="tag">Gamma MCP</span></div>
-      </div>
-
-</div>
-
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section class="section" id="skills" style="background:var(--bg-card)">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="eyebrow">How I Work</div>
-      <h2 class="section-title">Skills I can articulate<br>because I practiced them.</h2>
-      <p class="section-sub">Every skill below has at least one real project behind it.</p>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card reveal">
-        <div class="skill-name">Structured Prompting</div>
-        <div class="skill-desc">Role / Context / Task / Format from the first message. Reusable prompts for recurring tasks. JSON-structured outputs. Prompts that work for Lovable, Claude, and ChatGPT.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><span class="skill-lv">Advanced</span></div>
-      </div>
-      <div class="skill-card reveal d1">
-        <div class="skill-name">Vibe Coding</div>
-        <div class="skill-desc">Directing Lovable and Codex with precise English prompts to build full-stack features: admin panels, auth flows, QR sharing, WhatsApp redirects — without writing code manually.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot"></div><span class="skill-lv">Int–Advanced</span></div>
-      </div>
-      <div class="skill-card reveal d2">
-        <div class="skill-name">AI as Pair-Programmer</div>
-        <div class="skill-desc">35+ script versions in a single project. Real methodology: hypothesis → test → diagnosis → decision. Not "ask and receive" — iterative debugging with business context first.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><span class="skill-lv">Advanced</span></div>
-      </div>
-      <div class="skill-card reveal d3">
-        <div class="skill-name">MCP Configuration</div>
-        <div class="skill-desc">Installation and debugging of real MCP servers: Garmin, Gmail, Drive, Calendar, Gamma. Solved real env errors: PowerShell policy, OneDrive paths, malformed JSON.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot"></div><span class="skill-lv">Int–Advanced</span></div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-name">AI Product Management</div>
-        <div class="skill-desc">From idea to problem → user → use case → MVP → roadmap → features → constraints → implementation prompts. Applied in 5+ product projects across different industries.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><span class="skill-lv">Advanced</span></div>
-      </div>
-      <div class="skill-card reveal d1">
-        <div class="skill-name">AI Financial Modeling</div>
-        <div class="skill-desc">Built P&L models, CAC analysis, break-even calculations, and scenario planning with collaborative assumption validation. Detected CAC > gross profit before scaling ads — from joint analysis, not a generic recommendation.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><span class="skill-lv">Advanced</span></div>
-      </div>
-      <div class="skill-card reveal d2">
-        <div class="skill-name">Multi-LLM Orchestration</div>
-        <div class="skill-desc">Designed systems with multiple models in distinct roles sharing conversation history. Real cost benchmarking: Claude vs GPT-4o vs Gemini vs DeepSeek (~$0.07–0.19/run).</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot"></div><div class="skill-dot"></div><span class="skill-lv">Intermediate</span></div>
-      </div>
-      <div class="skill-card reveal d3">
-        <div class="skill-name">AI Safety by Design</div>
-        <div class="skill-desc">Designed privacy-first features for a children's app: no chat, no location, no phone/email, no photos, no open marketplace — only QR-based matched trades. Intentional constraint design, not an afterthought.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot"></div><span class="skill-lv">Int–Advanced</span></div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-name">Validating AI with Real Data</div>
-        <div class="skill-desc">Every time AI assumed a benchmark, I corrected it with real data: SII tax records, Jumpseller analytics, bank statements. "Real data over benchmarks" as a systematic methodology.</div>
-        <div class="skill-meter"><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><div class="skill-dot on"></div><span class="skill-lv">Advanced</span></div>
+      <div class="lab-card" data-cat="strategy">
+        <div class="lab-top"><span class="lab-icon">🏥</span><span class="badge badge-explore">◎ Exploración</span></div>
+        <div class="lab-title">IA de voz para cuidados paliativos</div>
+        <div class="lab-desc">Exploración de un producto de documentación clínica por voz para cuidados paliativos y salud remota en LATAM.</div>
+        <div class="lab-tags">Voice AI · Salud · Modelo de negocio</div>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- TOOLS -->
-<section class="section tools-section" id="tools">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="eyebrow">Tools I've Deployed</div>
-      <h2 class="section-title">Tools I use,<br>not tools I mention.</h2>
-      <p class="section-sub">Every item in this list has at least one real project behind it.</p>
-    </div>
-    <div class="tools-cats">
-      <div class="reveal">
-        <div class="tools-cat-title">AI / LLMs</div>
-        <div class="tools-row">
-          <div class="tool-pill"><div class="tool-pill-icon">🧠</div><div><div class="tool-pill-name">Claude (Anthropic)</div><div class="tool-pill-role">Main assistant + MCPs</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">💬</div><div><div class="tool-pill-name">ChatGPT / OpenAI API</div><div class="tool-pill-role">Tennis Memory + multi-LLM</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">✨</div><div><div class="tool-pill-name">Gemini 2.0 Flash</div><div class="tool-pill-role">Multi-LLM panelist</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🔍</div><div><div class="tool-pill-name">DeepSeek V3</div><div class="tool-pill-role">Multi-LLM panelist</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">⚡</div><div><div class="tool-pill-name">Lovable</div><div class="tool-pill-role">Vibe coding / React builder</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">💻</div><div><div class="tool-pill-name">Codex</div><div class="tool-pill-role">Repo-based AI coding</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🎯</div><div><div class="tool-pill-name">Gamma</div><div class="tool-pill-role">AI presentations + MCP</div></div></div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="tools-cat-title">MCPs Configured</div>
-        <div class="tools-row">
-          <div class="tool-pill"><div class="tool-pill-icon">⌚</div><div><div class="tool-pill-name">garmin-connect-mcp</div><div class="tool-pill-role">61 tools · sports & sleep</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📧</div><div><div class="tool-pill-name">Gmail MCP</div><div class="tool-pill-role">Search + HTML drafts</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📁</div><div><div class="tool-pill-name">Google Drive MCP</div><div class="tool-pill-role">Internal doc search</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📅</div><div><div class="tool-pill-name">Google Calendar MCP</div><div class="tool-pill-role">Recurring tax reminders</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🌐</div><div><div class="tool-pill-name">Claude for Chrome</div><div class="tool-pill-role">SII portal automation</div></div></div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="tools-cat-title">Code & Infrastructure</div>
-        <div class="tools-row">
-          <div class="tool-pill"><div class="tool-pill-icon">🟨</div><div><div class="tool-pill-name">Node.js + docx/pptxgenjs</div><div class="tool-pill-role">Programmatic documents</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🐍</div><div><div class="tool-pill-name">Python / Pandas</div><div class="tool-pill-role">Data consolidation</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📊</div><div><div class="tool-pill-name">Google Apps Script</div><div class="tool-pill-role">Full pipelines</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">⚛️</div><div><div class="tool-pill-name">React + TypeScript</div><div class="tool-pill-role">Frontend apps</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🗄️</div><div><div class="tool-pill-name">Supabase / PostgreSQL</div><div class="tool-pill-role">Backend + auth</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🚀</div><div><div class="tool-pill-name">GitHub + Vercel</div><div class="tool-pill-role">Deploy pipeline</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">⚙️</div><div><div class="tool-pill-name">Make.com</div><div class="tool-pill-role">Workflow automation</div></div></div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="tools-cat-title">Platforms & APIs</div>
-        <div class="tools-row">
-          <div class="tool-pill"><div class="tool-pill-icon">💳</div><div><div class="tool-pill-name">MercadoPago API</div><div class="tool-pill-role">Checkout Pro · 3 packs</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📬</div><div><div class="tool-pill-name">EmailJS + Resend</div><div class="tool-pill-role">Transactional email</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📣</div><div><div class="tool-pill-name">Meta Lead Ads</div><div class="tool-pill-role">180 leads · fake-door</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">🛒</div><div><div class="tool-pill-name">MercadoLibre API</div><div class="tool-pill-role">Bulk upload + pricing</div></div></div>
-          <div class="tool-pill"><div class="tool-pill-icon">📧</div><div><div class="tool-pill-name">Mailchimp</div><div class="tool-pill-role">180 leads · A/B subject line</div></div></div>
-        </div>
+    <div class="tools-line reveal">
+      <div class="tools-line-title">Herramientas que uso</div>
+      <div class="tools-row">
+        <span class="tool-pill">Claude</span><span class="tool-pill">ChatGPT / OpenAI API</span><span class="tool-pill">Gemini</span><span class="tool-pill">Lovable</span><span class="tool-pill">Codex</span><span class="tool-pill">Gamma</span><span class="tool-pill">MCPs</span><span class="tool-pill">Google Apps Script</span><span class="tool-pill">Python</span><span class="tool-pill">React</span><span class="tool-pill">Supabase</span><span class="tool-pill">GitHub + Vercel</span><span class="tool-pill">Make.com</span><span class="tool-pill">MercadoPago</span><span class="tool-pill">Mercado Libre API</span>
       </div>
     </div>
   </div>
@@ -729,50 +579,40 @@ footer a:hover{color:var(--amber)}
 <!-- QUOTE -->
 <div class="quote-wrap">
   <div class="quote-inner reveal">
-    <blockquote>"I use AI not to generate generic output, but as a <em>technical partner</em> to solve specific problems with real data, real constraints, and explicit trade-off decisions when the perfect solution doesn't exist."</blockquote>
-    <div class="quote-author">DARÍO NOCIONI · <a href="https://www.linkedin.com/in/darionocioni/" target="_blank" style="color:var(--amber);text-decoration:none">linkedin.com/in/darionocioni</a></div>
+    <blockquote>"Uso la IA no para generar respuestas genéricas, sino como <em>socio de trabajo</em> para resolver problemas concretos, con datos reales, restricciones reales y decisiones explícitas cuando la solución perfecta no existe."</blockquote>
   </div>
 </div>
 
+<!-- CONTACTO -->
+<section class="section contact" id="contacto">
+  <div class="section-inner reveal">
+    <div class="eyebrow">Contacto</div>
+    <h2 class="section-title">¿Conversamos?</h2>
+    <p class="section-sub">Si tienes un proceso que no fluye, una estrategia por definir o quieres ver cómo aplicar IA en tu negocio, escríbeme.</p>
+    <div class="contact-actions">
+      <a class="btn-primary" href="mailto:dnocioni1@gmail.com">dnocioni1@gmail.com</a>
+      <a class="btn-secondary" href="https://www.linkedin.com/in/darionocioni/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
-  <p>Darío Nocioni · Digital Executive · CEIBS Global EMBA 2024 · Santiago, Chile · June 2026 &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/darionocioni/" target="_blank">LinkedIn</a> &nbsp;·&nbsp;
+  <p>Darío Nocioni · Consultor en Estrategia y Operaciones · IA aplicada · Santiago, Chile &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/darionocioni/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:dnocioni1@gmail.com">dnocioni1@gmail.com</a></p>
 </footer>
 
 <script>
-// TERMINAL TYPING
-const phrases=[
-  'deploy ginseng.emproquim.cl --env=prod',
-  'python archivo_fenix.py --skus=2203',
-  'claude mcp connect garmin-connect',
-  'lovable build mi-album-canje --with-mateo',
-  'node inventario_ai.js && echo "Done."',
-  'vercel --prod # TurnosAlerta live',
-];
-let pi=0,ci=0,del=false;
-const el=document.getElementById('typed');
-function type(){
-  const p=phrases[pi];
-  if(!del){el.textContent=p.slice(0,++ci);if(ci===p.length){del=true;setTimeout(type,2000);return}}
-  else{el.textContent=p.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%phrases.length;setTimeout(type,350);return}}
-  setTimeout(type,del?25:52);
-}
-setTimeout(type,900);
-
-// FILTER
+// FILTRO LABORATORIO
 const tabs=document.querySelectorAll('.filter-tab');
-const cards=document.querySelectorAll('.project-card');
+const cards=document.querySelectorAll('.lab-card');
 tabs.forEach(tab=>{
   tab.addEventListener('click',()=>{
     tabs.forEach(t=>t.classList.remove('active'));
     tab.classList.add('active');
     const f=tab.dataset.filter;
-    cards.forEach(c=>{
-      if(f==='all'||c.dataset.cat===f){c.classList.remove('hidden')}
-      else{c.classList.add('hidden')}
-    });
+    cards.forEach(c=>c.classList.toggle('hidden',!(f==='all'||c.dataset.cat===f)));
   });
 });
 
