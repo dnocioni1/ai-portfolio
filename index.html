@@ -10,6 +10,8 @@
 <meta property="og:url" content="https://ai-portfolio-dnocioni1.vercel.app">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
+<link rel="alternate" hreflang="es" href="https://ai-portfolio-dnocioni1.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://ai-portfolio-dnocioni1.vercel.app/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -48,6 +50,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:58px;display:flex;ali
 .nav-links a:hover{color:var(--amber)}
 .nav-cta{background:var(--amber);color:#000;font-size:.8rem;font-weight:700;padding:.4rem 1rem;border-radius:6px;text-decoration:none;transition:opacity .2s}
 .nav-cta:hover{opacity:.85}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.lang{font-family:var(--mono);font-size:.72rem;color:var(--slate-dim);letter-spacing:.06em}
+.lang a{color:var(--slate);text-decoration:none;transition:color .2s}
+.lang a:hover{color:var(--amber)}
+.lang strong{color:var(--amber);font-weight:600}
 
 /* HERO */
 .hero{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4rem;padding:7rem 4rem 4rem;max-width:1200px;margin:0 auto}
@@ -215,7 +222,10 @@ footer a:hover{color:var(--amber)}
     <li><a href="#metodo">Cómo trabajo</a></li>
     <li><a href="#laboratorio">Laboratorio IA</a></li>
   </ul>
-  <a class="nav-cta" href="#contacto">Contacto</a>
+  <div class="nav-right">
+    <span class="lang"><strong>ES</strong> · <a href="/en/" hreflang="en">EN</a></span>
+    <a class="nav-cta" href="#contacto">Contacto</a>
+  </div>
 </nav>
 
 <!-- HERO -->

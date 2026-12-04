@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Darío Nocioni — Strategy &amp; Operations Consultant · Applied AI</title>
+<meta name="description" content="Darío Nocioni — Strategy and Operations Consultant with applied AI. 15+ years leading digital businesses in Latin America. Cases in hospitality, legaltech, retail and consumer goods.">
+<meta property="og:title" content="Darío Nocioni — Strategy &amp; Operations Consultant · Applied AI">
+<meta property="og:description" content="Strategy, process redesign and applied AI, from diagnosis to implementation. Real cases with real data.">
+<meta property="og:url" content="https://ai-portfolio-dnocioni1.vercel.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="es" href="https://ai-portfolio-dnocioni1.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://ai-portfolio-dnocioni1.vercel.app/en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0C0F1A;
+  --bg-card:#131929;
+  --bg-card2:#1A2236;
+  --amber:#F59E0B;
+  --amber-dim:rgba(245,158,11,0.12);
+  --amber-border:rgba(245,158,11,0.25);
+  --white:#FFFFFF;
+  --slate:#94A3B8;
+  --slate-dim:#64748B;
+  --border:rgba(255,255,255,0.07);
+  --green:#10B981;
+  --green-dim:rgba(16,185,129,0.12);
+  --blue:#3B82F6;
+  --blue-dim:rgba(59,130,246,0.12);
+  --purple:#8B5CF6;
+  --purple-dim:rgba(139,92,246,0.12);
+  --display:'Plus Jakarta Sans',sans-serif;
+  --body:'Inter',sans-serif;
+  --mono:'JetBrains Mono',monospace;
+  --radius:14px;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--white);-webkit-font-smoothing:antialiased;line-height:1.6}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 2rem;background:rgba(12,15,26,0.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--white);text-decoration:none;letter-spacing:-.01em}
+.nav-logo span{color:var(--amber)}
+.nav-links{display:flex;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.82rem;font-weight:500;color:var(--slate);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--amber)}
+.nav-cta{background:var(--amber);color:#000;font-size:.8rem;font-weight:700;padding:.4rem 1rem;border-radius:6px;text-decoration:none;transition:opacity .2s}
+.nav-cta:hover{opacity:.85}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.lang{font-family:var(--mono);font-size:.72rem;color:var(--slate-dim);letter-spacing:.06em}
+.lang a{color:var(--slate);text-decoration:none;transition:color .2s}
+.lang a:hover{color:var(--amber)}
+.lang strong{color:var(--amber);font-weight:600}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4rem;padding:7rem 4rem 4rem;max-width:1200px;margin:0 auto}
+.hero-eyebrow{font-family:var(--mono);font-size:.72rem;color:var(--amber);letter-spacing:.12em;text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
+.hero-eyebrow::before{content:'';width:20px;height:1px;background:var(--amber)}
+.hero h1{font-family:var(--display);font-size:clamp(2.2rem,4vw,3.4rem);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin-bottom:1.5rem}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero-sub{font-size:1rem;color:var(--slate);line-height:1.75;max-width:520px;margin-bottom:2rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--amber);color:#000;font-weight:700;font-size:.88rem;padding:.75rem 1.5rem;border-radius:8px;text-decoration:none;transition:opacity .2s}
+.btn-primary:hover{opacity:.85}
+.btn-secondary{border:1px solid var(--border);color:var(--slate);font-size:.88rem;padding:.75rem 1.5rem;border-radius:8px;text-decoration:none;transition:border-color .2s,color .2s}
+.btn-secondary:hover{border-color:var(--amber);color:var(--amber)}
+.hero-areas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem}
+.hero-area{font-family:var(--mono);font-size:.68rem;color:var(--slate);border:1px solid var(--border);border-radius:20px;padding:.3rem .8rem;letter-spacing:.03em}
+
+/* HERO RIGHT */
+.hero-right{display:flex;flex-direction:column;align-items:center;gap:2rem}
+.hero-photo-wrap{position:relative;width:220px;height:220px}
+.hero-photo{width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:center top;border:3px solid var(--amber-border);filter:grayscale(15%)}
+.hero-photo-ring{position:absolute;inset:-10px;border-radius:50%;border:1px solid var(--amber-border);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-photo-dot{position:absolute;top:8px;right:8px;width:10px;height:10px;background:var(--amber);border-radius:50%;box-shadow:0 0 8px var(--amber)}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;width:100%}
+.hero-stat{background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:1rem;text-align:center}
+.hero-stat-num{font-family:var(--display);font-size:1.8rem;font-weight:800;color:var(--amber);line-height:1}
+.hero-stat-label{font-size:.72rem;color:var(--slate);margin-top:.3rem}
+
+/* SECTION BASE */
+.section{padding:5rem 2rem}
+.section-inner{max-width:1100px;margin:0 auto}
+.section-header{margin-bottom:3rem}
+.eyebrow{font-family:var(--mono);font-size:.7rem;color:var(--amber);letter-spacing:.14em;text-transform:uppercase;margin-bottom:.6rem}
+.section-title{font-family:var(--display);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.section-sub{color:var(--slate);font-size:.95rem;margin-top:.6rem;max-width:600px;line-height:1.7}
+
+/* CASE CARDS */
+.cases-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.case-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;display:flex;flex-direction:column;gap:1rem;transition:transform .2s,border-color .2s,box-shadow .2s}
+.case-card:hover{transform:translateY(-3px);border-color:var(--amber-border);box-shadow:0 8px 32px rgba(245,158,11,.08)}
+.case-card.featured{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;align-items:start}
+.case-head{display:flex;flex-direction:column;gap:.75rem}
+.case-meta{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.case-sector{font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.1em;text-transform:uppercase}
+.case-title{font-family:var(--display);font-size:1.15rem;font-weight:700;line-height:1.3}
+.case-card.featured .case-title{font-size:1.45rem}
+.case-blocks{display:flex;flex-direction:column;gap:.9rem}
+.case-block-label{font-family:var(--mono);font-size:.64rem;color:var(--slate-dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.2rem}
+.case-block-text{font-size:.86rem;color:var(--slate);line-height:1.65}
+.case-result{background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:8px;padding:.7rem 1rem;font-size:.84rem;color:var(--white);line-height:1.55}
+.case-result strong{color:var(--amber)}
+.badge{font-family:var(--mono);font-size:.62rem;font-weight:600;padding:.22rem .6rem;border-radius:20px;letter-spacing:.04em;white-space:nowrap}
+.badge-prod{background:var(--green-dim);color:#34D399;border:1px solid rgba(16,185,129,.2)}
+.badge-practice{background:var(--blue-dim);color:#60A5FA;border:1px solid rgba(59,130,246,.2)}
+.badge-explore{background:var(--purple-dim);color:#A78BFA;border:1px solid rgba(139,92,246,.2)}
+.badge-live{background:var(--amber-dim);color:var(--amber);border:1px solid var(--amber-border)}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.75rem;border-top:1px solid var(--border)}
+.tag{font-family:var(--mono);font-size:.62rem;color:var(--slate-dim);background:rgba(255,255,255,.03);border:1px solid var(--border);padding:.18rem .5rem;border-radius:4px}
+.card-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;color:var(--amber);text-decoration:none;transition:opacity .2s}
+.card-link:hover{opacity:.75}
+.card-link::after{content:'↗';font-size:.7rem}
+
+/* TIMELINE */
+.timeline{display:flex;flex-direction:column;border-left:1px solid var(--amber-border);margin-left:.4rem}
+.tl-item{position:relative;padding:0 0 2.25rem 2rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:'';position:absolute;left:-6px;top:.45rem;width:11px;height:11px;border-radius:50%;background:var(--bg-card);border:2px solid var(--amber)}
+.tl-item.now::before{background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.tl-when{font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.08em;text-transform:uppercase}
+.tl-org{font-family:var(--display);font-size:1.05rem;font-weight:700;margin-top:.2rem}
+.tl-role{font-size:.85rem;color:var(--slate);margin-top:.1rem}
+.tl-achieve{font-size:.84rem;color:var(--white);opacity:.85;margin-top:.5rem;line-height:1.6;max-width:680px}
+.edu-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.edu{background:var(--bg-card2);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem}
+.edu-k{font-family:var(--mono);font-size:.64rem;color:var(--amber);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.35rem}
+.edu-v{font-size:.88rem;font-weight:600}
+.edu-s{font-size:.78rem;color:var(--slate);margin-top:.15rem}
+
+/* METHOD */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.step{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem}
+.step-n{font-family:var(--mono);font-size:.72rem;color:var(--amber);letter-spacing:.1em}
+.step-t{font-family:var(--display);font-size:1.1rem;font-weight:700;margin:.4rem 0 .6rem}
+.step-d{font-size:.85rem;color:var(--slate);line-height:1.65}
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.25rem}
+.principle{display:flex;gap:.9rem;align-items:flex-start;background:var(--bg-card2);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem}
+.principle-i{font-size:1.1rem;flex-shrink:0;margin-top:.05rem}
+.principle-t{font-size:.9rem;font-weight:600}
+.principle-d{font-size:.8rem;color:var(--slate);margin-top:.15rem;line-height:1.55}
+.formats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.25rem}
+.format{border:1px dashed var(--amber-border);border-radius:10px;padding:1.1rem 1.25rem}
+.format-t{font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--amber)}
+.format-d{font-size:.82rem;color:var(--slate);margin-top:.25rem;line-height:1.55}
+
+/* LAB */
+.filter-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.filter-tab{font-family:var(--mono);font-size:.72rem;font-weight:500;padding:.45rem 1rem;border-radius:20px;border:1px solid var(--border);color:var(--slate);background:transparent;cursor:pointer;transition:all .2s;letter-spacing:.04em}
+.filter-tab:hover{border-color:var(--amber-border);color:var(--amber)}
+.filter-tab.active{background:var(--amber);border-color:var(--amber);color:#000;font-weight:700}
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.lab-card{background:var(--bg-card2);border:1px solid var(--border);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column;gap:.55rem;transition:border-color .2s}
+.lab-card:hover{border-color:var(--amber-border)}
+.lab-card.hidden{display:none}
+.lab-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.lab-icon{font-size:1.15rem}
+.lab-title{font-family:var(--display);font-size:.92rem;font-weight:700;line-height:1.3}
+.lab-desc{font-size:.8rem;color:var(--slate);line-height:1.55}
+.lab-tags{font-family:var(--mono);font-size:.6rem;color:var(--slate-dim);margin-top:auto;padding-top:.5rem}
+.tools-line{margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border)}
+.tools-line-title{font-family:var(--mono);font-size:.68rem;color:var(--amber);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.9rem}
+.tools-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.tool-pill{font-size:.78rem;color:var(--white);background:var(--bg-card2);border:1px solid var(--border);border-radius:8px;padding:.4rem .8rem}
+
+/* QUOTE */
+.quote-wrap{background:linear-gradient(135deg,rgba(245,158,11,.08) 0%,transparent 60%);border-top:1px solid var(--amber-border);border-bottom:1px solid var(--amber-border);padding:4rem 2rem;text-align:center}
+.quote-inner{max-width:720px;margin:0 auto}
+blockquote{font-family:var(--display);font-size:clamp(1rem,2.2vw,1.3rem);font-weight:600;line-height:1.65;color:var(--white)}
+blockquote em{font-style:normal;color:var(--amber)}
+
+/* CONTACT */
+.contact{text-align:center}
+.contact .section-sub{margin:0 auto}
+.contact-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+
+/* FOOTER */
+footer{padding:2rem;text-align:center;font-size:.8rem;color:var(--slate-dim);border-top:1px solid var(--border)}
+footer a{color:var(--slate);text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--amber)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:none}
+.d1{transition-delay:.05s}.d2{transition-delay:.1s}.d3{transition-delay:.15s}
+
+/* MOBILE */
+@media(max-width:860px){
+  .case-card.featured{grid-template-columns:1fr;gap:1rem}
+  .steps,.principles,.formats,.edu-row{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;padding:6rem 1.5rem 3rem;gap:2.5rem;text-align:center}
+  .hero-sub{margin:0 auto 2rem}
+  .hero-actions,.hero-areas{justify-content:center}
+  .hero-right{order:-1}
+  .hero-photo-wrap{width:150px;height:150px}
+  .hero-photo,.hero-photo-ring{width:150px;height:150px}
+  .nav-links{display:none}
+  .cases-grid{grid-template-columns:1fr}
+  .section{padding:3.5rem 1.25rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero-photo-ring{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/en/">Darío<span>.</span>Nocioni</a>
+  <ul class="nav-links">
+    <li><a href="#cases">Cases</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#approach">How I work</a></li>
+    <li><a href="#lab">AI Lab</a></li>
+  </ul>
+  <div class="nav-right">
+    <span class="lang"><a href="/" hreflang="es">ES</a> · <strong>EN</strong></span>
+    <a class="nav-cta" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div style="background:radial-gradient(ellipse 60% 50% at 80% 50%,rgba(245,158,11,.07) 0%,transparent 70%)">
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Strategy &amp; Operations Consultant · Applied AI</div>
+    <h1>Strategy that gets executed.<br><em>Operations that work.</em></h1>
+    <p class="hero-sub">15+ years leading digital businesses in retail, fintech and education across Latin America. Today I work with companies and startups on strategy, process redesign and applied AI: from diagnosis to implementation, with real data.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#cases">See the cases</a>
+      <a class="btn-secondary" href="#contact">Let's talk</a>
+    </div>
+    <div class="hero-areas">
+      <span class="hero-area">Strategy &amp; go-to-market</span>
+      <span class="hero-area">Processes &amp; operations</span>
+      <span class="hero-area">E-commerce &amp; digital channels</span>
+      <span class="hero-area">AI &amp; automation</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="/photo.jpg" alt="Darío Nocioni">
+      <div class="hero-photo-ring"></div>
+      <div class="hero-photo-dot"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">Years in digital business</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">Consulting cases</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">AI projects built</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">LATAM countries</div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- CASES -->
+<section class="section" id="cases">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">Consulting cases</div>
+      <h2 class="section-title">Real problems.<br>Concrete interventions.</h2>
+      <p class="section-sub">Every case follows the same logic: understand the problem with data, intervene where it matters most, and leave a clear way to measure it.</p>
+    </div>
+
+    <div class="cases-grid">
+
+      <!-- HOSPITALITY -->
+      <article class="case-card featured reveal">
+        <div class="case-head">
+          <div class="case-meta"><span class="case-sector">Hospitality · Santiago</span><span class="badge badge-live">● In progress</span></div>
+          <h3 class="case-title">Redesigning the B2B billing process</h3>
+          <div class="card-tags" style="margin-top:.5rem"><span class="tag">Process mapping</span><span class="tag">Change management</span><span class="tag">Supervised AI agents</span><span class="tag">Hotel PMS</span></div>
+        </div>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problem</div>
+            <div class="case-block-text">Mismatches between corporate clients' purchase orders and invoices were delaying collections and eating up staff hours, in a business with flat rates and rising labor costs.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervention</div>
+            <div class="case-block-text">Mapped the process with the team, built a typology of cases and a validated flow diagram. Staged roadmap: simple high-impact fixes first, then automation with human-supervised agents on top of the existing hotel management system.</div>
+          </div>
+          <div class="case-result"><strong>How it's measured:</strong> days between guest check-out and invoice dispatch. One indicator the team understands and can manage.</div>
+        </div>
+      </article>
+
+      <!-- LEGALTECH -->
+      <article class="case-card reveal">
+        <div class="case-meta"><span class="case-sector">Legaltech · Startup</span><span class="badge badge-practice">◆ Strategy consulting</span></div>
+        <h3 class="case-title">Go-to-market and business model</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problem</div>
+            <div class="case-block-text">A legaltech startup needed to structure its market entry: who to sell to first, through which channel, and how to charge.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervention</div>
+            <div class="case-block-text">Advisory on go-to-market strategy and business model design.</div>
+          </div>
+        </div>
+        <div class="card-tags"><span class="tag">Go-to-market</span><span class="tag">Business model</span><span class="tag">Confidential client</span></div>
+      </article>
+
+      <!-- ARCHIVO FENIX -->
+      <article class="case-card reveal d1">
+        <div class="case-meta"><span class="case-sector">Retail · Tires</span><span class="badge badge-prod">✓ In production</span></div>
+        <h3 class="case-title">Automated pricing pipeline</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problem</div>
+            <div class="case-block-text">Pricing 2,203 SKUs from two distributors for Mercado Libre was a one-hour manual process, prone to error.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervention</div>
+            <div class="case-block-text">Pricing engine with 6 parameters (margin, freight, VAT, commission, markup and discount) and automatic output ready for bulk upload.</div>
+          </div>
+          <div class="case-result"><strong>1 hour → 5 minutes.</strong> Reproducible, auditable process, used daily by the client.</div>
+        </div>
+        <div class="card-tags"><span class="tag">Automation</span><span class="tag">Pricing</span><span class="tag">Mercado Libre</span></div>
+      </article>
+
+      <!-- KGC -->
+      <article class="case-card reveal">
+        <div class="case-meta"><span class="case-sector">Consumer · Health</span><span class="badge badge-prod">✓ Live</span></div>
+        <h3 class="case-title">Market entry and e-commerce for KGC in Chile</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problem</div>
+            <div class="case-block-text">Korea Ginseng Corporation needed a route into Chile: channels, pricing and a profitable model for its distributor.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervention</div>
+            <div class="case-block-text">Channel research (pharmacies, marketplaces, distributors), pricing benchmark, distributor P&amp;L model and a full e-commerce build with online payments.</div>
+          </div>
+          <div class="case-result"><strong>Live store with real sales</strong>, a 180-lead campaign and a 3-year plan. CEIBS Global EMBA capstone project.</div>
+        </div>
+        <a class="card-link" href="https://ginseng.emproquim.cl" target="_blank" rel="noopener">ginseng.emproquim.cl</a>
+        <div class="card-tags"><span class="tag">Market entry</span><span class="tag">E-commerce</span><span class="tag">Financial model</span></div>
+      </article>
+
+      <!-- GAIA WAVES -->
+      <article class="case-card reveal d1">
+        <div class="case-meta"><span class="case-sector">DTC Retail · Kidswear</span><span class="badge badge-prod">✓ Delivered</span></div>
+        <h3 class="case-title">Funnel diagnosis before scaling ads</h3>
+        <div class="case-blocks">
+          <div>
+            <div class="case-block-label">Problem</div>
+            <div class="case-block-text">The brand wanted to grow by increasing its ad spend.</div>
+          </div>
+          <div>
+            <div class="case-block-label">Intervention</div>
+            <div class="case-block-text">Funnel analysis with real sales and tax data: 0.93% conversion and 93% cart abandonment.</div>
+          </div>
+          <div class="case-result"><strong>Avoided burning cash:</strong> acquisition cost (~CLP 30K) exceeded gross profit per order (~CLP 18K). A 54-activity growth plan to fix conversion first.</div>
+        </div>
+        <div class="card-tags"><span class="tag">CRO</span><span class="tag">Unit economics</span><span class="tag">Growth plan</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience" style="background:var(--bg-card)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">Experience</div>
+      <h2 class="section-title">15 years on the<br>executing side.</h2>
+      <p class="section-sub">Before advising, I led teams, budgets and launches in retail, fintech, education and marketplaces.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item now">
+        <div class="tl-when">Today</div>
+        <div class="tl-org">Independent consultant</div>
+        <div class="tl-role">Strategy, operations and applied AI</div>
+        <div class="tl-achieve">Consulting for companies and startups in hospitality, legaltech, retail and consumer goods, plus my own lab of AI products and automations.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">2022 – 2025</div>
+        <div class="tl-org">SMU (Unimarc · Alvi)</div>
+        <div class="tl-role">Head of E-Commerce Strategy</div>
+        <div class="tl-achieve">Owned the digital channel P&amp;L and 20+ concurrent strategic initiatives. Redesigned the fulfillment model: cost down from ~30% to ~20% of sales.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">LATAM</div>
+        <div class="tl-org">Edenred · Fleet &amp; Mobility</div>
+        <div class="tl-role">Regional Director</div>
+        <div class="tl-achieve">Bridge between Paris headquarters and country GMs in Brazil, Argentina, Mexico and Colombia. Strategic alliances, M&amp;A evaluation and multi-country platform rollouts.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">Higher education</div>
+        <div class="tl-org">UNIACC</div>
+        <div class="tl-role">Vice-Rector of Admissions and Marketing</div>
+        <div class="tl-achieve">CRM-driven commercial restructuring: 25% revenue CAGR and a sales cycle cut in half.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when">Marketplace</div>
+        <div class="tl-org">Groupon</div>
+        <div class="tl-role">City Manager</div>
+        <div class="tl-achieve">Zero-to-one launches in Argentina and Chile.</div>
+      </div>
+    </div>
+    <div class="edu-row reveal">
+      <div class="edu"><div class="edu-k">MBA</div><div class="edu-v">CEIBS Global Executive MBA</div><div class="edu-s">Shanghai · Class of 2024 · Applied AI focus</div></div>
+      <div class="edu"><div class="edu-k">Master's</div><div class="edu-v">MSc in IT and Management</div><div class="edu-s">Pontificia Universidad Católica de Chile</div></div>
+      <div class="edu"><div class="edu-k">Undergraduate</div><div class="edu-v">BA in Economics</div><div class="edu-s">Universidad de San Andrés, Argentina</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="section" id="approach">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">How I work</div>
+      <h2 class="section-title">Simple, measurable<br>and staged.</h2>
+      <p class="section-sub">I don't start with a solution. I start by understanding the business with the team that runs it every day.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <div class="step-t">Diagnose</div>
+        <div class="step-d">I map the process or strategy with the people who run it, using real data, not assumptions. I define one simple success indicator.</div>
+      </div>
+      <div class="step reveal d1">
+        <div class="step-n">02</div>
+        <div class="step-t">Pilot</div>
+        <div class="step-d">I test the simplest, highest-impact fixes first. If technology or AI is needed, I build it and validate it small.</div>
+      </div>
+      <div class="step reveal d2">
+        <div class="step-n">03</div>
+        <div class="step-t">Scale and hand over</div>
+        <div class="step-d">What works gets documented, automated where it makes sense, and handed to the team, training included.</div>
+      </div>
+    </div>
+    <div class="principles">
+      <div class="principle reveal"><div class="principle-i">📊</div><div><div class="principle-t">Real data over benchmarks</div><div class="principle-d">Every recommendation is validated with the business's own data: sales, tax, operations.</div></div></div>
+      <div class="principle reveal d1"><div class="principle-i">🤝</div><div><div class="principle-t">AI with human oversight</div><div class="principle-d">AI speeds up the work; decisions and control stay with the team.</div></div></div>
+      <div class="principle reveal"><div class="principle-i">🧩</div><div><div class="principle-t">On top of existing systems</div><div class="principle-d">Before adding new tools, I make the most of the ones the team already uses.</div></div></div>
+      <div class="principle reveal d1"><div class="principle-i">🛠️</div><div><div class="principle-t">I build, not just recommend</div><div class="principle-d">I can go from strategy to a working prototype without depending on a technical team.</div></div></div>
+    </div>
+    <div class="formats">
+      <div class="format reveal"><div class="format-t">Scoped project</div><div class="format-d">One problem, one scope and one defined deliverable: diagnosis, strategy or automation.</div></div>
+      <div class="format reveal d1"><div class="format-t">Part-time engagement</div><div class="format-d">Recurring, hourly presence alongside the team to implement and sustain the change.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LAB -->
+<section class="section" id="lab" style="background:var(--bg-card)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="eyebrow">AI Lab</div>
+      <h2 class="section-title">What I build<br>to learn by doing.</h2>
+      <p class="section-sub">Products, automations and agents built with AI. It's where I test tools before bringing them to a client.</p>
+    </div>
+
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="product">📱 Products</button>
+      <button class="filter-tab" data-filter="automation">⚙️ Automation</button>
+      <button class="filter-tab" data-filter="agents">🔌 Agents &amp; MCPs</button>
+      <button class="filter-tab" data-filter="strategy">📊 Strategy</button>
+    </div>
+
+    <div class="lab-grid">
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">🎾</span><span class="badge badge-prod">✓ Live</span></div>
+        <div class="lab-title">Tennis Memory</div>
+        <div class="lab-desc">Sports SaaS: training journal with historical analysis and AI-generated pre-match recommendations.</div>
+        <a class="card-link" href="https://tennismemory.com" target="_blank" rel="noopener">tennismemory.com</a>
+        <div class="lab-tags">React · OpenAI API · Supabase</div>
+      </div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">🐧</span><span class="badge badge-prod">✓ Live</span></div>
+        <div class="lab-title">Refuerza</div>
+        <div class="lab-desc">Duolingo-style math practice app for Chilean kids in grades 1–8, with AI-generated exercises aligned to the national curriculum.</div>
+        <a class="card-link" href="https://refuerza-k16u.vercel.app/" target="_blank" rel="noopener">refuerza-k16u.vercel.app</a>
+        <div class="lab-tags">React · Anthropic API · PWA</div>
+      </div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">⭐</span><span class="badge badge-prod">✓ Live</span></div>
+        <div class="lab-title">Mi Álbum Mundial 2026</div>
+        <div class="lab-desc">App for kids to track and trade World Cup stickers via QR. Designed with a real user and privacy by design.</div>
+        <a class="card-link" href="https://mi-album-canje.lovable.app" target="_blank" rel="noopener">mi-album-canje.lovable.app</a>
+        <div class="lab-tags">Lovable · React · Supabase</div>
+      </div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">📚</span><span class="badge badge-practice">◆ MVP</span></div>
+        <div class="lab-title">Mis Clases Pro</div>
+        <div class="lab-desc">Simple CRM for teachers and coaches: students, classes, payments and attendance in one place.</div>
+        <a class="card-link" href="https://misclasespro.lovable.app" target="_blank" rel="noopener">misclasespro.lovable.app</a>
+        <div class="lab-tags">Lovable · Supabase · Codex</div>
+      </div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">😴</span><span class="badge badge-practice">◆ MVP</span></div>
+        <div class="lab-title">TurnosAlerta</div>
+        <div class="lab-desc">B2B product to reduce shift-worker fatigue, with sleep and energy recommendations based on each worker's schedule.</div>
+        <a class="card-link" href="https://turnosalerta.lovable.app" target="_blank" rel="noopener">turnosalerta.lovable.app</a>
+        <div class="lab-tags">Lovable · Codex</div>
+      </div>
+      <div class="lab-card" data-cat="product">
+        <div class="lab-top"><span class="lab-icon">🧪</span><span class="badge badge-prod">✓ Live</span></div>
+        <div class="lab-title">JungKwanJang · Fake-door test</div>
+        <div class="lab-desc">Landing page to validate demand for Korean red ginseng before committing to inventory, with WhatsApp-first conversion.</div>
+        <a class="card-link" href="https://jungkwanjang.lovable.app" target="_blank" rel="noopener">jungkwanjang.lovable.app</a>
+        <div class="lab-tags">Lovable · Meta Ads · WhatsApp</div>
+      </div>
+      <div class="lab-card" data-cat="automation">
+        <div class="lab-top"><span class="lab-icon">💳</span><span class="badge badge-prod">✓ In use</span></div>
+        <div class="lab-title">Expense reconciliation from bank statements</div>
+        <div class="lab-desc">Browser tool that reads PDF statements from three Chilean banks and builds a categorized monthly dashboard.</div>
+        <div class="lab-tags">Apps Script · Drive API · Regex</div>
+      </div>
+      <div class="lab-card" data-cat="automation">
+        <div class="lab-top"><span class="lab-icon">📋</span><span class="badge badge-prod">✓ Accepted by SII</span></div>
+        <div class="lab-title">F22 tax return + tax calendar</div>
+        <div class="lab-desc">Full 2026 annual tax filing under Chile's semi-integrated regime, calculated with AI. Plus a public tax calendar covering 7 regimes.</div>
+        <div class="lab-tags">Google Sheets · Apps Script · Claude</div>
+      </div>
+      <div class="lab-card" data-cat="automation">
+        <div class="lab-top"><span class="lab-icon">📄</span><span class="badge badge-practice">◆ Practical</span></div>
+        <div class="lab-title">Programmatic document generation</div>
+        <div class="lab-desc">Word reports and PowerPoint decks generated with code, with tables, styles and real data.</div>
+        <div class="lab-tags">Node.js · docx · pptxgenjs</div>
+      </div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">🤖</span><span class="badge badge-practice">◆ Architecture</span></div>
+        <div class="lab-title">Conversational agent for a distributor</div>
+        <div class="lab-desc">Architecture that lets a beverage distributor query its data in plain Spanish instead of Excel formulas.</div>
+        <div class="lab-tags">PostgreSQL · SQL · OpenAI API</div>
+      </div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">🔌</span><span class="badge badge-prod">✓ Daily use</span></div>
+        <div class="lab-title">Google Workspace MCPs</div>
+        <div class="lab-desc">Gmail, Drive, Calendar and Gamma connected to Claude for day-to-day work: emails, document search and presentations.</div>
+        <div class="lab-tags">Gmail · Drive · Calendar · Gamma</div>
+      </div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">⌚</span><span class="badge badge-prod">✓ Running</span></div>
+        <div class="lab-title">Garmin MCP</div>
+        <div class="lab-desc">Server giving Claude access to 61 Garmin tools to analyze training and recovery in natural language.</div>
+        <div class="lab-tags">garmin-connect-mcp · Node.js</div>
+      </div>
+      <div class="lab-card" data-cat="agents">
+        <div class="lab-top"><span class="lab-icon">🧠</span><span class="badge badge-practice">◆ Practical</span></div>
+        <div class="lab-title">Multi-LLM discussion panel</div>
+        <div class="lab-desc">Three agents with different roles debate a business idea in rounds, with a moderator. Cost per run: ~US$0.07–0.19.</div>
+        <div class="lab-tags">Claude · GPT-4o · Gemini · DeepSeek</div>
+      </div>
+      <div class="lab-card" data-cat="strategy">
+        <div class="lab-top"><span class="lab-icon">💊</span><span class="badge badge-practice">◆ Proposal</span></div>
+        <div class="lab-title">Wellness strategy for a pharmacy chain</div>
+        <div class="lab-desc">Proposal for a Chilean pharmacy chain to compete in supplements against Amazon and iHerb.</div>
+        <div class="lab-tags">Category strategy · Private label</div>
+      </div>
+      <div class="lab-card" data-cat="strategy">
+        <div class="lab-top"><span class="lab-icon">🎡</span><span class="badge badge-practice">◆ Design</span></div>
+        <div class="lab-title">B2B2C ticketing platform</div>
+        <div class="lab-desc">Design of a channel to sell discounted tickets through partner companies, with per-partner tracking.</div>
+        <div class="lab-tags">B2B2C design · Product discovery</div>
+      </div>
+      <div class="lab-card" data-cat="strategy">
+        <div class="lab-top"><span class="lab-icon">🏥</span><span class="badge badge-explore">◎ Exploration</span></div>
+        <div class="lab-title">Voice AI for palliative care</div>
+        <div class="lab-desc">Exploration of a voice-based clinical documentation product for palliative care and remote health in LATAM.</div>
+        <div class="lab-tags">Voice AI · Healthcare · Business model</div>
+      </div>
+    </div>
+
+    <div class="tools-line reveal">
+      <div class="tools-line-title">Tools I use</div>
+      <div class="tools-row">
+        <span class="tool-pill">Claude</span><span class="tool-pill">ChatGPT / OpenAI API</span><span class="tool-pill">Gemini</span><span class="tool-pill">Lovable</span><span class="tool-pill">Codex</span><span class="tool-pill">Gamma</span><span class="tool-pill">MCPs</span><span class="tool-pill">Google Apps Script</span><span class="tool-pill">Python</span><span class="tool-pill">React</span><span class="tool-pill">Supabase</span><span class="tool-pill">GitHub + Vercel</span><span class="tool-pill">Make.com</span><span class="tool-pill">MercadoPago</span><span class="tool-pill">Mercado Libre API</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote-wrap">
+  <div class="quote-inner reveal">
+    <blockquote>"I use AI not to generate generic output, but as a <em>working partner</em> to solve specific problems, with real data, real constraints and explicit trade-offs when the perfect solution doesn't exist."</blockquote>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="section-inner reveal">
+    <div class="eyebrow">Contact</div>
+    <h2 class="section-title">Let's talk.</h2>
+    <p class="section-sub">If you have a process that isn't flowing, a strategy to define, or want to see how AI could apply to your business, get in touch.</p>
+    <div class="contact-actions">
+      <a class="btn-primary" href="mailto:dnocioni1@gmail.com">dnocioni1@gmail.com</a>
+      <a class="btn-secondary" href="https://www.linkedin.com/in/darionocioni/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Darío Nocioni · Strategy &amp; Operations Consultant · Applied AI · Santiago, Chile &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/darionocioni/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:dnocioni1@gmail.com">dnocioni1@gmail.com</a></p>
+</footer>
+
+<script>
+// LAB FILTER
+const tabs=document.querySelectorAll('.filter-tab');
+const cards=document.querySelectorAll('.lab-card');
+tabs.forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    const f=tab.dataset.filter;
+    cards.forEach(c=>c.classList.toggle('hidden',!(f==='all'||c.dataset.cat===f)));
+  });
+});
+
+// SCROLL REVEAL
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}});
+},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach(r=>obs.observe(r));
+</script>
+</body>
+</html>
